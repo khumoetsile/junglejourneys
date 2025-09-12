@@ -1,0 +1,155 @@
+“Build a fast, responsive, accessible multi-page website for Jungle Journeys Mobile Safaris (Botswana). Use the attached logo as the primary brand mark and design around an elegant safari aesthetic (earth tones, deep greens, warm sand, high-contrast readable typography). Create clean navigation, strong hero sections with clear CTAs, and SEO-ready content.
+Primary CTAs: ‘Plan Your Safari’, ‘Enquire on WhatsApp’, ‘Download Sample Itinerary’.
+Contacts: Office: Maun, Botswana · Email: (replace with final) · Phone/WhatsApp: +267 76986450 · Social: Facebook, Instagram, TikTok.
+Footer: contact details, social icons, quick links, copyright, privacy, terms.
+
+Site Map & URLs
+
+Home (/) — Hero headline: “Your Adventure Awaits”. Subhead: “Botswana mobile safaris led by an Advanced EMT for unmatched safety, comfort, and authentic wilderness experiences.” Buttons for Plan Your Safari & WhatsApp. Trust badges (EMT-led, Local Guides, Sustainable Tourism). Highlight 3 services (Budget, Custom, Day Trips). Destinations teaser (Okavango, Chobe, Moremi). ‘Why Choose Us’ icons: 24/7 Safety & Care, Expert Local Guides, Flexible Packages, Responsible Tourism. Reviews carousel (placeholders).
+
+About (/about) — Company Overview, Vision & Mission, Founder’s Message (Rutendo Fernando, Founder & Director, Licensed Advanced EMT—personally accompanies every safari). Safety & medical readiness section (equipment, protocols).
+
+Safaris (/safaris) — Overview of offerings with cards linking to subpages:
+
+Budget Mobile Safaris (/safaris/budget) — Dome tents, shared ablutions, game drives, cultural experiences, pro guides & chefs, great value.
+
+Custom Safaris (/safaris/custom) — Tailor-made itineraries, flexible durations & destinations, for families/couples/groups, sample day-by-day planner.
+
+Day Trips & Short Excursions (/safaris/day-trips) — For locals or time-limited visitors; list popular half-day/day routes.
+
+Corporate & Group Safaris (/safaris/corporate) — Team-building, incentives, logistics, safety briefings.
+
+Destinations (/destinations) — Grid linking to detail pages:
+
+Okavango Delta (/destinations/okavango-delta) — UNESCO site, waterways, mokoro, wildlife.
+
+Chobe National Park (/destinations/chobe) — Elephant herds, river cruises, sunsets.
+
+Moremi Game Reserve (/destinations/moremi) — Predator capital.
+
+Khwai Concession (/destinations/khwai) — Community-run, excellent sightings.
+
+Makgadikgadi Pans (/destinations/makgadikgadi) — Salt pans, desert vistas.
+
+Central Kalahari (/destinations/central-kalahari) — Remote wilderness.
+Each destination page: hero image, best season, highlights, typical activities, wildlife to expect, practical tips.
+
+Packages (/packages) — Feature sample itineraries with inclusions/exclusions, upgrade options, and enquiry buttons:
+
+Budget Safari: Moremi & Khwai (4 Days) — Bullet inclusions: dome tents + shared ablutions, game drives & cultural experiences, professional guides & chefs, budget-friendly comfort.
+
+Tailor-Made Safari — Flexible duration & route, multi-park options; show 7-day sample with day-by-day overview.
+
+Why Choose Us (/why-us) — 24/7 EMT safety, experienced guides, flexible budgets, sustainability pledge, community empowerment.
+
+Safety & Medical (/safety) — Detail EMT credentials, emergency protocols, kit list, evacuation partners, guest pre-trip health guidance.
+
+Sustainability & Community (/sustainability) — Responsible travel practices, local sourcing, conservation partnerships, community projects.
+
+Gallery (/gallery) — Optimized, lazy-loaded images with captions and lightbox.
+
+Blog/Guides (/blog) — Articles for SEO (e.g., “Best Time to Visit the Okavango Delta”, “What to Pack for a Mobile Safari”, “Family-Friendly Botswana Safaris”, “Safety on Safari: EMT-Led Advantages”).
+
+FAQs (/faqs) — Booking, payments, packing, seasons, dietary needs, safety, age limits.
+
+Contact / Enquire (/contact) — Form + map (Maun), WhatsApp click-to-chat, email link, office hours.
+
+Copy (use and lightly expand for SEO)
+
+Company Overview (About):
+Jungle Journeys Mobile Safaris is a proudly Botswana-based operator crafting unforgettable journeys across the Okavango Delta, Chobe National Park, Moremi, Khwai, Makgadikgadi, and the Central Kalahari. Our Founder & Director, Rutendo Fernando, is a licensed Advanced Emergency Medical Technician (EMT) who personally accompanies every safari—delivering unmatched safety, comfort, and professional care from your first briefing to your final sundowner.
+Vision: To be Botswana’s most trusted and memorable mobile safari operator, delivering personalized, sustainable, life-changing experiences.
+Mission: To offer safe, professional, and inspiring journeys that celebrate Botswana’s natural heritage while empowering local communities.
+
+Founder’s Message (About):
+“Welcome to Jungle Journeys. I’m passionate about sharing Botswana’s beauty through authentic wilderness experiences. As a licensed Advanced EMT, your wellbeing is my highest priority. I personally guide each journey so you can relax and immerse yourself in nature.” — Rutendo Fernando, Founder & Director.
+
+Services (Safaris overview):
+
+Budget Mobile Safaris — Affordable adventures with dome tents, shared facilities, hearty bush cuisine, and classic game drives.
+
+Custom Safaris — Tailor-made itineraries for families, couples, or groups.
+
+Day Trips & Short Excursions — Ideal for locals or time-limited visitors.
+
+Corporate & Group Safaris — Team-building with safety briefings and logistics support.
+
+Why Choose Us (Why Us):
+• 24/7 Safety & Care — EMT-led safaris with professional protocols.
+• Expert Local Guides — Deep knowledge of wildlife and terrain.
+• Flexible Packages — Options for every budget and travel style.
+• Authentic Bush Comfort — Real wilderness with thoughtful touches.
+• Sustainable Travel — Low-impact camps, community partnerships.
+• Personalized Service — You’re never just a booking number.
+
+Forms & Conversion
+
+Global Enquiry Form (embed on /contact and as a drawer CTA): Full name, email, phone/WhatsApp, group size, preferred dates, interests (Budget / Custom / Day Trip / Corporate), destinations of interest (multi-select), special notes, checkbox for “Send me preparation guide PDF”, consent checkbox.
+
+WhatsApp CTA: https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I’d%20like%20to%20plan%20a%20safari.
+
+Newsletter signup in footer (double opt-in).
+
+Downloadables: auto-email “What to Pack for a Mobile Safari (PDF)” after enquiry.
+
+SEO Requirements
+
+Semantic HTML; one H1 per page; logical H2/H3 structure.
+
+Meta titles (≤60 chars) and meta descriptions (≤160 chars) for every page.
+
+Schema.org JSON-LD: Organization, LocalBusiness (Maun), and TouristTrip for packages; BreadcrumbList globally.
+
+Open Graph/Twitter Cards with featured images per page.
+
+Friendly URL slugs as mapped above.
+
+Internal linking between Safaris, Destinations, and Blog.
+
+Image alt text describing wildlife/location.
+
+XML sitemap & robots.txt.
+
+Performance budget: Largest Contentful Paint ≤2.5s on 3G; compress & lazy-load images.
+
+Accessibility & UX
+
+WCAG 2.1 AA: proper contrast, focus states, keyboard nav, ARIA where needed.
+
+Clear, sticky top nav; mobile-first menus.
+
+Breadcrumbs on inner pages; back-to-top; readable font sizes.
+
+Testimonials carousel with pause controls.
+
+Content Blocks to Include
+
+Safety & Medical Readiness (gear list, response workflow, evacuation partners).
+
+Sustainability & Community (how guests contribute).
+
+Trip Planner Widget (non-booking: collects preferences, shows suggested routes).
+
+FAQs (10–15 entries).
+
+Blog (create 6 starter posts outlined above with ~600–900 words each, Botswana-focused keywords).
+
+Starter Meta Examples
+
+Home title: “Jungle Journeys Mobile Safaris | EMT-Led Botswana Safaris”
+Description: “Mobile safaris across Okavango, Chobe, Moremi & more—personally led by a licensed Advanced EMT for unmatched safety and authentic bush experiences.”
+
+Destinations/Okavango: “Okavango Delta Safaris | Jungle Journeys”
+Description: “Explore the UNESCO-listed Okavango Delta—mokoro channels, big game, and pristine wilderness on EMT-led mobile safaris from Maun, Botswana.”
+
+Tech & Delivery
+
+Build a multi-page site with reusable layouts/components and a global design system (colors, typography, spacing, buttons, cards).
+
+Optimize images and icons; include favicon and manifest; set correct language and locale.
+
+Provide a simple content config (JSON/YAML) so the client can edit packages, destinations, FAQs, and contact info without touching code.
+
+Include a .zip export and clear README for deployment. Ensure all internal links work and 404 page is styled with a ‘Plan Your Safari’ CTA.
+
+Use the attached Jungle Journeys logo as the site logo and in social previews.”
