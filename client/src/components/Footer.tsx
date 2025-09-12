@@ -3,17 +3,44 @@ import { Facebook, Instagram } from "lucide-react";
 import JungleJourneysLogo from "./JungleJourneysLogo";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { useMutation } from "@tanstack/react-query";
+import { apiRequest } from "@/lib/queryClient";
+import { useToast } from "@/hooks/use-toast";
+import { useState } from "react";
 
 export default function Footer() {
+  const [email, setEmail] = useState('');
+  const { toast } = useToast();
+
+  const newsletterMutation = useMutation({
+    mutationFn: async (email: string) => {
+      const response = await apiRequest('POST', '/api/newsletter', { email });
+      return response.json();
+    },
+    onSuccess: () => {
+      toast({
+        title: "Subscribed!",
+        description: "Thank you for subscribing to our newsletter!",
+      });
+      setEmail('');
+    },
+    onError: (error: any) => {
+      const isAlreadySubscribed = error.message?.includes('already subscribed');
+      toast({
+        title: isAlreadySubscribed ? "Already Subscribed" : "Error",
+        description: isAlreadySubscribed 
+          ? "This email is already subscribed to our newsletter." 
+          : "Failed to subscribe. Please try again.",
+        variant: isAlreadySubscribed ? "default" : "destructive",
+      });
+    },
+  });
+
   const handleNewsletterSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const formData = new FormData(e.currentTarget);
-    const email = formData.get('email') as string;
-    
-    // TODO: Implement newsletter subscription
-    console.log('Newsletter subscription:', email);
-    alert('Thank you for subscribing to our newsletter!');
-    (e.target as HTMLFormElement).reset();
+    if (email.trim()) {
+      newsletterMutation.mutate(email.trim());
+    }
   };
 
   return (
@@ -105,7 +132,8 @@ export default function Footer() {
             <form onSubmit={handleNewsletterSubmit} className="space-y-3" data-testid="newsletter-form">
               <Input
                 type="email"
-                name="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
                 placeholder="Your email address"
                 className="w-full bg-gray-700 text-white border-gray-600 focus:border-accent"
                 required
@@ -113,10 +141,11 @@ export default function Footer() {
               />
               <Button
                 type="submit"
+                disabled={newsletterMutation.isPending}
                 className="w-full bg-primary hover:bg-primary/90 text-primary-foreground"
                 data-testid="newsletter-submit"
               >
-                Subscribe
+                {newsletterMutation.isPending ? 'Subscribing...' : 'Subscribe'}
               </Button>
             </form>
           </div>
