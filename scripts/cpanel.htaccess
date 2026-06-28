@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Leave PHP and static assets alone
+  RewriteRule ^mail-bridge\.php$ - [L]
+  RewriteRule ^assets/ - [L]
+  RewriteRule ^.*\.(js|css|png|jpg|jpeg|gif|svg|ico|webp|woff|woff2|txt|xml|json)$ - [L]
+
+  # SPA fallback — send all other routes to index.html
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.html [L]
+</IfModule>

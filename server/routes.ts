@@ -89,8 +89,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const contact = await storage.createContact(validatedData);
       
       console.log(`New contact message received from ${contact.email}`);
-      
-      res.json({ 
+
+      res.json({
         success: true, 
         message: "Message sent successfully",
         id: contact.id 

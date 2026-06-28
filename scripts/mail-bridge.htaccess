@@ -1,0 +1,12 @@
+# Optional: upload as public_html/.htaccess (or merge into existing .htaccess)
+# Adds CORS for the mail bridge when testing from localhost
+
+<IfModule mod_headers.c>
+  SetEnvIf Origin "^http://localhost:5000$" CORS_ORIGIN=$0
+  SetEnvIf Origin "^http://127\.0\.0\.1:5000$" CORS_ORIGIN=$0
+  SetEnvIf Origin "^https://junglejourneys\.co\.bw$" CORS_ORIGIN=$0
+  Header always set Access-Control-Allow-Origin "%{CORS_ORIGIN}e" env=CORS_ORIGIN
+  Header always set Access-Control-Allow-Methods "POST, OPTIONS" env=CORS_ORIGIN
+  Header always set Access-Control-Allow-Headers "Content-Type" env=CORS_ORIGIN
+  Header always set Vary "Origin" env=CORS_ORIGIN
+</IfModule>

@@ -9,7 +9,7 @@ import SEO from "@/lib/seo";
 import { siteConfig } from "@/data/content";
 import { MapPin, Phone, Mail, Clock, MessageCircle, Send } from "lucide-react";
 import { useMutation } from "@tanstack/react-query";
-import { apiRequest } from "@/lib/queryClient";
+import { sendContactEmailViaBridge } from "@/lib/sendContactEmail";
 import { useToast } from "@/hooks/use-toast";
 
 interface ContactFormData {
@@ -35,8 +35,7 @@ export default function Contact() {
 
   const contactMutation = useMutation({
     mutationFn: async (data: ContactFormData) => {
-      const response = await apiRequest('POST', '/api/contact', data);
-      return response.json();
+      await sendContactEmailViaBridge(data);
     },
     onSuccess: () => {
       toast({

@@ -7,7 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useMutation } from "@tanstack/react-query";
-import { apiRequest } from "@/lib/queryClient";
+import { sendEnquiryEmailViaBridge } from "@/lib/sendContactEmail";
 import { useToast } from "@/hooks/use-toast";
 
 interface EnquiryFormData {
@@ -42,8 +42,7 @@ export default function EnquiryModal() {
 
   const enquiryMutation = useMutation({
     mutationFn: async (data: EnquiryFormData) => {
-      const response = await apiRequest('POST', '/api/enquiries', data);
-      return response.json();
+      await sendEnquiryEmailViaBridge(data);
     },
     onSuccess: () => {
       toast({
