@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { destinations } from "@/data/content";
-import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock, Globe, Mountain, PawPrint, Users, Sunrise } from "lucide-react";
 
 export default function CentralKalahari() {
   const destination = destinations.find(d => d.id === "central-kalahari");
@@ -15,7 +15,7 @@ export default function CentralKalahari() {
 
   if (!destination) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Central%20Kalahari%20Game%20Reserve%20safaris.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Central%20Kalahari%20Game%20Reserve%20safaris.";
 
   return (
     <>
@@ -85,13 +85,13 @@ export default function CentralKalahari() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="San people demonstrating traditional tracking skills in Kalahari"
+                src="/images/cheetah-family.jpg"
+                alt="Cheetah and cub resting in open Kalahari grassland"
                 className="rounded-lg object-cover h-48"
               />
               <img 
-                src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Black-maned Kalahari lion in desert landscape"
+                src="/images/lion-cubs.jpg"
+                alt="Young lion cubs resting with their pride"
                 className="rounded-lg object-cover h-48 mt-8"
               />
             </div>
@@ -114,10 +114,8 @@ export default function CentralKalahari() {
               <Card key={index} className="text-center p-6" data-testid={`highlight-${index}`}>
                 <CardContent className="p-0">
                   <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                    <span className="text-3xl">
-                      {index === 0 ? "🌍" : index === 1 ? "🏜️" : index === 2 ? "🦎" : 
-                       index === 3 ? "👥" : index === 4 ? "🌄" : "📸"}
-                    </span>
+                    {index === 0 ? <Globe className="w-8 h-8 text-primary" /> : index === 1 ? <Mountain className="w-8 h-8 text-primary" /> : index === 2 ? <PawPrint className="w-8 h-8 text-primary" /> :
+                     index === 3 ? <Users className="w-8 h-8 text-primary" /> : index === 4 ? <Sunrise className="w-8 h-8 text-primary" /> : <Camera className="w-8 h-8 text-primary" />}
                   </div>
                   <h3 className="text-lg font-bold mb-3">{highlight}</h3>
                 </CardContent>
@@ -177,7 +175,7 @@ export default function CentralKalahari() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-5xl mb-4 block">🦁</span>
+                <PawPrint className="w-10 h-10 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Black-Maned Lions</h3>
                 <p className="text-sm text-muted-foreground">Distinctive black manes developed as adaptation to the desert environment.</p>
               </CardContent>
@@ -185,7 +183,7 @@ export default function CentralKalahari() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-5xl mb-4 block">🐆</span>
+                <PawPrint className="w-10 h-10 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Desert Cheetahs</h3>
                 <p className="text-sm text-muted-foreground">Built for speed across open plains with enhanced water conservation abilities.</p>
               </CardContent>
@@ -193,7 +191,7 @@ export default function CentralKalahari() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-5xl mb-4 block">🐺</span>
+                <PawPrint className="w-10 h-10 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Brown Hyenas</h3>
                 <p className="text-sm text-muted-foreground">Highly adapted scavengers that can survive without water for extended periods.</p>
               </CardContent>
@@ -201,7 +199,7 @@ export default function CentralKalahari() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-5xl mb-4 block">🦌</span>
+                <PawPrint className="w-10 h-10 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Gemsbok</h3>
                 <p className="text-sm text-muted-foreground">Perfectly adapted antelopes that can survive without drinking water.</p>
               </CardContent>
@@ -240,7 +238,7 @@ export default function CentralKalahari() {
                   <div className="text-center">
                     <div className="text-3xl font-bold text-primary mb-2">20,000+</div>
                     <div className="text-lg font-medium text-muted-foreground mb-4">Years of Heritage</div>
-                    <div className="text-3xl">👥</div>
+                    <Users className="w-8 h-8 mx-auto text-primary" />
                   </div>
                 </div>
               </CardContent>

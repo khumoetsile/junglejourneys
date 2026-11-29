@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { safariTypes } from "@/data/content";
-import { Check, ArrowLeft, Clock, MapPin, Users } from "lucide-react";
+import { Check, ArrowLeft, Clock, MapPin, Users, Car, Compass, Coffee, Ticket, Binoculars, HeartPulse, Briefcase, Home, Plane } from "lucide-react";
 
 export default function DayTrips() {
   const dayTripSafari = safariTypes.find(s => s.id === "day-trips");
@@ -15,24 +15,24 @@ export default function DayTrips() {
 
   if (!dayTripSafari) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20day%20trips%20and%20short%20excursions.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20day%20trips%20and%20short%20excursions.";
 
   const dayTripOptions = [
     {
-      title: "Moremi Half-Day Game Drive",
-      duration: "4-5 hours",
-      price: "From $120",
+      title: "Moremi Full-Day activity",
+      duration: "10 hours",
+      price: "From $320",
       description: "Perfect introduction to Botswana's wildlife with early morning or late afternoon game drives.",
       highlights: ["Big cat sightings", "Bird watching", "Professional guide", "Light refreshments"],
-      image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      image: "/images/lion-cubs.jpg"
     },
     {
-      title: "Chobe River Day Trip",
+      title: "Chobe National Park Excursions",
       duration: "8 hours",
       price: "From $180",
       description: "Combine land and water game viewing with boat cruise and game drive in Chobe National Park.",
       highlights: ["Elephant herds", "River cruise", "Game drive", "Lunch included"],
-      image: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      image: "/images/giraffe.jpg"
     },
     {
       title: "Okavango Delta Mokoro Experience",
@@ -40,31 +40,31 @@ export default function DayTrips() {
       price: "From $150",
       description: "Traditional dugout canoe experience through the pristine waterways of the Okavango Delta.",
       highlights: ["Mokoro canoeing", "Walking safari", "Delta ecosystem", "Traditional guide"],
-      image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      image: "/images/cheetah-family.jpg"
     },
     {
       title: "Cultural Village Experience",
       duration: "3-4 hours",
-      price: "From $80",
+      price: "From $140",
       description: "Visit local communities and learn about traditional Botswana culture and customs.",
       highlights: ["Village tour", "Traditional crafts", "Cultural exchange", "Local lunch"],
-      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      image: "/images/impalas-waterhole.jpg"
     },
     {
-      title: "Scenic Flight & Game Drive",
-      duration: "5-6 hours",
-      price: "From $350",
-      description: "Aerial views of the Delta followed by ground-level wildlife viewing for the ultimate perspective.",
-      highlights: ["Scenic flight", "Aerial photography", "Game drive", "Unique perspectives"],
-      image: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      title: "Scenic Flight",
+      duration: "45 minutes",
+      price: "From $310",
+      description: "Aerial views of the Delta for the ultimate perspective. No ground-level wildlife. Scenic package only.",
+      highlights: ["Scenic flight", "Aerial photography", "Unique perspectives"],
+      image: "/images/okavango-aerial.jpg"
     },
     {
-      title: "Sunset Safari & Dinner",
-      duration: "5-6 hours",
-      price: "From $200",
-      description: "Evening game drive followed by traditional bush dinner under the African stars.",
-      highlights: ["Sunset viewing", "Night sounds", "Bush dinner", "Stargazing"],
-      image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      title: "Sundowner Cruise & Dinner",
+      duration: "4-5 hours",
+      price: "From $380",
+      description: "Glide through the Thamalakane River, merging into the Okavango Delta, followed by a traditional bush dinner or any desired cuisine upon request.",
+      highlights: ["Guided Boat Cruise", "Sunset Viewing", "Bush Dinner", "Night Sounds"],
+      image: "/images/cheetah-family.jpg"
     }
   ];
 
@@ -189,7 +189,7 @@ export default function DayTrips() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="text-center" data-testid="included-transport">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🚗</span>
+                <Car className="w-7 h-7 text-primary" />
               </div>
               <h3 className="text-xl font-bold mb-3">Transport</h3>
               <p className="text-muted-foreground">Pick-up and drop-off from Maun accommodation or airport in comfortable safari vehicles.</p>
@@ -197,7 +197,7 @@ export default function DayTrips() {
 
             <div className="text-center" data-testid="included-guide">
               <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🗺️</span>
+                <Compass className="w-7 h-7 text-secondary" />
               </div>
               <h3 className="text-xl font-bold mb-3">Professional Guide</h3>
               <p className="text-muted-foreground">Experienced, knowledgeable guides with EMT safety oversight and local wildlife expertise.</p>
@@ -205,7 +205,7 @@ export default function DayTrips() {
 
             <div className="text-center" data-testid="included-refreshments">
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🥤</span>
+                <Coffee className="w-7 h-7 text-accent-foreground" />
               </div>
               <h3 className="text-xl font-bold mb-3">Refreshments</h3>
               <p className="text-muted-foreground">Light refreshments, water, and meals (depending on trip duration) provided throughout the day.</p>
@@ -213,7 +213,7 @@ export default function DayTrips() {
 
             <div className="text-center" data-testid="included-fees">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🎫</span>
+                <Ticket className="w-7 h-7 text-primary" />
               </div>
               <h3 className="text-xl font-bold mb-3">Park Fees</h3>
               <p className="text-muted-foreground">All necessary park entrance fees and permits included in the quoted price.</p>
@@ -221,7 +221,7 @@ export default function DayTrips() {
 
             <div className="text-center" data-testid="included-equipment">
               <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🔭</span>
+                <Binoculars className="w-7 h-7 text-secondary" />
               </div>
               <h3 className="text-xl font-bold mb-3">Equipment</h3>
               <p className="text-muted-foreground">Binoculars, field guides, and safety equipment provided for enhanced wildlife viewing.</p>
@@ -229,7 +229,7 @@ export default function DayTrips() {
 
             <div className="text-center" data-testid="included-safety">
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🏥</span>
+                <HeartPulse className="w-7 h-7 text-accent-foreground" />
               </div>
               <h3 className="text-xl font-bold mb-3">EMT Safety</h3>
               <p className="text-muted-foreground">Advanced medical emergency preparedness and safety protocols on every excursion.</p>
@@ -251,7 +251,7 @@ export default function DayTrips() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🏢</span>
+                <Briefcase className="w-8 h-8 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Business Travelers</h3>
                 <p className="text-sm text-muted-foreground">Make the most of limited time with efficient wildlife experiences between meetings.</p>
               </CardContent>
@@ -259,7 +259,7 @@ export default function DayTrips() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🏠</span>
+                <Home className="w-8 h-8 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Botswana Residents</h3>
                 <p className="text-sm text-muted-foreground">Explore your own country's incredible wildlife without overnight camping requirements.</p>
               </CardContent>
@@ -267,7 +267,7 @@ export default function DayTrips() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">✈️</span>
+                <Plane className="w-8 h-8 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Transit Passengers</h3>
                 <p className="text-sm text-muted-foreground">Extended layovers in Maun can become mini-safari adventures with careful timing.</p>
               </CardContent>
@@ -275,7 +275,7 @@ export default function DayTrips() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">👨‍👩‍👧‍👦</span>
+                <Users className="w-8 h-8 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Families</h3>
                 <p className="text-sm text-muted-foreground">Test the waters with shorter safari experiences before committing to multi-day adventures.</p>
               </CardContent>

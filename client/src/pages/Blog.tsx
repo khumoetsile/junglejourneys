@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { blogPosts } from "@/data/content";
-import { ArrowRight, Calendar, Clock, User, Tag } from "lucide-react";
+import { ArrowRight, Calendar, Clock, User, Tag, PawPrint, Camera, Backpack, HeartPulse } from "lucide-react";
 
 export default function Blog() {
   const openEnquiryModal = () => {
@@ -35,8 +35,8 @@ export default function Blog() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="blog-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Safari guides sharing knowledge and expertise in Botswana wilderness"
+            src="/images/cheetah-family.jpg"
+            alt="Adult cheetah resting in Botswana grassland with a young cub"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>
@@ -222,7 +222,7 @@ export default function Blog() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Card className="text-center p-6 hover:shadow-lg transition-shadow cursor-pointer" data-testid="topic-wildlife">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🦁</span>
+                <PawPrint className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-2">Wildlife Viewing</h3>
                 <p className="text-sm text-muted-foreground">Best times and locations for incredible wildlife encounters</p>
               </CardContent>
@@ -230,7 +230,7 @@ export default function Blog() {
 
             <Card className="text-center p-6 hover:shadow-lg transition-shadow cursor-pointer" data-testid="topic-photography">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">📸</span>
+                <Camera className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-2">Photography Tips</h3>
                 <p className="text-sm text-muted-foreground">Capture stunning safari photos with expert techniques</p>
               </CardContent>
@@ -238,7 +238,7 @@ export default function Blog() {
 
             <Card className="text-center p-6 hover:shadow-lg transition-shadow cursor-pointer" data-testid="topic-packing">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🎒</span>
+                <Backpack className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-2">Packing Guides</h3>
                 <p className="text-sm text-muted-foreground">Essential items and smart packing strategies for mobile safaris</p>
               </CardContent>
@@ -246,7 +246,7 @@ export default function Blog() {
 
             <Card className="text-center p-6 hover:shadow-lg transition-shadow cursor-pointer" data-testid="topic-safety">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🏥</span>
+                <HeartPulse className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-2">Safety & Health</h3>
                 <p className="text-sm text-muted-foreground">Medical preparations and safety protocols for wilderness travel</p>
               </CardContent>
@@ -271,7 +271,7 @@ export default function Blog() {
             >
               Plan Your Safari
             </Button>
-            <Button asChild variant="outline" className="border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg font-semibold">
+            <Button asChild variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg font-semibold">
               <Link href="/contact" data-testid="blog-contact">Ask Questions</Link>
             </Button>
           </div>

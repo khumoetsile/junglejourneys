@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { safariTypes } from "@/data/content";
-import { Check, ArrowLeft, Users, Shield, Calendar, Target } from "lucide-react";
+import { Check, ArrowLeft, Users, Shield, Calendar, Target, Handshake, Star, Zap, Smartphone, Trophy } from "lucide-react";
 
 export default function CorporateSafaris() {
   const corporateSafari = safariTypes.find(s => s.id === "corporate");
@@ -15,7 +15,7 @@ export default function CorporateSafaris() {
 
   if (!corporateSafari) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20corporate%20and%20group%20safari%20experiences.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20corporate%20and%20group%20safari%20experiences.";
 
   const corporatePackages = [
     {
@@ -24,7 +24,7 @@ export default function CorporateSafaris() {
       groupSize: "10-30 people",
       description: "Strengthen team bonds through shared wildlife experiences and outdoor challenges in a unique African setting.",
       features: ["Leadership activities", "Group challenges", "Communication exercises", "Shared meals", "Evening team activities"],
-      image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      image: "/images/cheetah-family.jpg"
     },
     {
       title: "Incentive Travel Safari",
@@ -32,7 +32,7 @@ export default function CorporateSafaris() {
       groupSize: "5-50 people",
       description: "Reward top performers with luxury safari experiences that create lasting memories and motivation.",
       features: ["Luxury accommodations", "Exclusive experiences", "Award ceremonies", "Professional photography", "Custom gifts"],
-      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      image: "/images/impalas-waterhole.jpg"
     },
     {
       title: "Conference & Retreat",
@@ -40,7 +40,7 @@ export default function CorporateSafaris() {
       groupSize: "15-100 people",
       description: "Combine business objectives with unique meeting venues in the heart of Botswana's wilderness.",
       features: ["Meeting facilities", "Audio-visual equipment", "Business services", "Networking events", "Breakout sessions"],
-      image: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
+      image: "/images/giraffe.jpg"
     }
   ];
 
@@ -212,7 +212,7 @@ export default function CorporateSafaris() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="p-6 text-center">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🤝</span>
+                <Handshake className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Shared Experiences</h3>
                 <p className="text-muted-foreground text-sm">Wildlife encounters create lasting shared memories that strengthen team bonds beyond the office environment.</p>
               </CardContent>
@@ -220,7 +220,7 @@ export default function CorporateSafaris() {
 
             <Card className="p-6 text-center">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🌟</span>
+                <Star className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Unique Setting</h3>
                 <p className="text-muted-foreground text-sm">The African wilderness provides an inspiring backdrop that breaks routine and stimulates creative thinking.</p>
               </CardContent>
@@ -228,7 +228,7 @@ export default function CorporateSafaris() {
 
             <Card className="p-6 text-center">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">💪</span>
+                <Zap className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Challenge & Growth</h3>
                 <p className="text-muted-foreground text-sm">Outdoor challenges and new experiences promote personal growth and team collaboration skills.</p>
               </CardContent>
@@ -236,7 +236,7 @@ export default function CorporateSafaris() {
 
             <Card className="p-6 text-center">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🎯</span>
+                <Target className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Achievement Focus</h3>
                 <p className="text-muted-foreground text-sm">Safari activities naturally promote goal-setting, planning, and achievement recognition.</p>
               </CardContent>
@@ -244,7 +244,7 @@ export default function CorporateSafaris() {
 
             <Card className="p-6 text-center">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">📱</span>
+                <Smartphone className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Digital Detox</h3>
                 <p className="text-muted-foreground text-sm">Remote wilderness locations encourage disconnection from devices and reconnection with colleagues.</p>
               </CardContent>
@@ -252,7 +252,7 @@ export default function CorporateSafaris() {
 
             <Card className="p-6 text-center">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🏆</span>
+                <Trophy className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Motivation & Reward</h3>
                 <p className="text-muted-foreground text-sm">Exclusive safari experiences serve as powerful incentives and recognition for outstanding performance.</p>
               </CardContent>

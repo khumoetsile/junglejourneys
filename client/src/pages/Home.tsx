@@ -2,10 +2,10 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
-import { ArrowRight, Check, Star } from "lucide-react";
+import { ArrowRight, Check, Star, HeartPulse, Compass, Scale, Tent, Leaf, Heart, BadgeCheck } from "lucide-react";
 
 export default function Home() {
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20plan%20a%20safari.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20plan%20a%20safari.";
 
   const openEnquiryModal = () => {
     const event = new CustomEvent('openEnquiryModal');
@@ -21,21 +21,21 @@ export default function Home() {
     {
       title: "Budget Mobile Safaris",
       description: "Affordable adventures with dome tents, shared facilities, hearty bush cuisine, and classic game drives.",
-      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+      image: "/images/impalas-waterhole.jpg",
       features: ["Dome tents & shared ablutions", "Game drives & cultural experiences", "Professional guides & chefs"],
       link: "/safaris/budget"
     },
     {
       title: "Custom Safaris",
       description: "Tailor-made itineraries with flexible durations & destinations, perfect for families, couples, or groups.",
-      image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+      image: "/images/cheetah-family.jpg",
       features: ["Personalized itineraries", "Flexible durations", "Multi-destination options"],
       link: "/safaris/custom"
     },
     {
       title: "Day Trips & Short Excursions",
       description: "Perfect for locals or time-limited visitors. Experience Botswana's highlights in half-day or full-day adventures.",
-      image: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400",
+      image: "/images/giraffe.jpg",
       features: ["Half-day & full-day options", "Popular routes available", "Perfect for tight schedules"],
       link: "/safaris/day-trips"
     }
@@ -45,51 +45,51 @@ export default function Home() {
     {
       title: "Okavango Delta",
       description: "UNESCO World Heritage Site with pristine waterways and incredible wildlife diversity",
-      image: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+      image: "/images/okavango-aerial.jpg",
       link: "/destinations/okavango-delta"
     },
     {
       title: "Chobe National Park", 
       description: "Home to Africa's largest elephant population and spectacular river cruises",
-      image: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+      image: "/images/giraffe.jpg",
       link: "/destinations/chobe"
     },
     {
       title: "Moremi Game Reserve",
       description: "The predator capital of Botswana with diverse ecosystems and big cat sightings", 
-      image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+      image: "/images/lion-cubs.jpg",
       link: "/destinations/moremi"
     }
   ];
 
   const features = [
     {
-      icon: "🏥",
+      icon: HeartPulse,
       title: "24/7 Safety & Care",
       description: "EMT-led safaris with professional medical protocols and emergency preparedness for complete peace of mind."
     },
     {
-      icon: "🗺️",
+      icon: Compass,
       title: "Expert Local Guides",
       description: "Deep knowledge of wildlife behavior, terrain, and local culture ensures authentic and enriching experiences."
     },
     {
-      icon: "⚖️",
+      icon: Scale,
       title: "Flexible Packages",
       description: "Options for every budget and travel style, from budget-friendly adventures to luxury custom experiences."
     },
     {
-      icon: "🏕️",
+      icon: Tent,
       title: "Authentic Bush Comfort",
       description: "Real wilderness experiences with thoughtful touches that ensure comfort without compromising authenticity."
     },
     {
-      icon: "🌱",
+      icon: Leaf,
       title: "Sustainable Travel",
       description: "Low-impact camping practices and community partnerships that benefit local conservation efforts."
     },
     {
-      icon: "❤️",
+      icon: Heart,
       title: "Personalized Service",
       description: "You're never just a booking number. Every guest receives individual attention and customized experiences."
     }
@@ -122,15 +122,15 @@ export default function Home() {
         title="Jungle Journeys Mobile Safaris | EMT-Led Botswana Safaris"
         description="Mobile safaris across Okavango, Chobe, Moremi & more—personally led by a licensed Advanced EMT for unmatched safety and authentic bush experiences."
         keywords="Botswana safari, mobile safari, EMT-led safari, Okavango Delta, Chobe National Park, Moremi Game Reserve"
-        image="https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=630"
+        image="/images/cheetah-family.jpg"
       />
 
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16" data-testid="hero-section">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="African savanna landscape with acacia trees during golden hour sunset"
+          <img
+            src="/images/cheetah-family.jpg"
+            alt="Cheetah with cub in the Botswana wilderness"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/40"></div>
@@ -140,7 +140,7 @@ export default function Home() {
         <div className="relative z-10 text-center text-white px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
           <div className="fade-in">
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold font-serif mb-6 leading-tight" data-testid="hero-title">
-              Your Adventure <span className="italic text-accent">Awaits</span>
+              Adventure <span className="italic text-accent">with Care</span>
             </h1>
             <p className="text-xl sm:text-2xl lg:text-3xl mb-8 text-gray-200 max-w-4xl mx-auto leading-relaxed" data-testid="hero-subtitle">
               Botswana mobile safaris led by an Advanced EMT for unmatched safety, comfort, and authentic wilderness experiences.
@@ -149,17 +149,27 @@ export default function Home() {
             {/* Trust Badges */}
             <div className="flex flex-wrap justify-center items-center gap-6 mb-10 text-sm">
               <div className="flex items-center space-x-2 glass-morphism rounded-full px-4 py-2">
-                <span>🏥</span>
+                <HeartPulse className="w-4 h-4" />
                 <span>EMT-Led</span>
               </div>
               <div className="flex items-center space-x-2 glass-morphism rounded-full px-4 py-2">
-                <span>🗺️</span>
+                <Compass className="w-4 h-4" />
                 <span>Local Guides</span>
               </div>
               <div className="flex items-center space-x-2 glass-morphism rounded-full px-4 py-2">
-                <span>🌱</span>
+                <Leaf className="w-4 h-4" />
                 <span>Sustainable Tourism</span>
               </div>
+              <a
+                href="https://www.safaribooking.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center space-x-2 glass-morphism rounded-full px-4 py-2 hover:bg-white/20 transition-colors"
+                data-testid="hero-safaribooking-badge"
+              >
+                <BadgeCheck className="w-4 h-4" />
+                <span>Listed on SafariBooking.com</span>
+              </a>
             </div>
 
             {/* CTA Buttons */}
@@ -186,7 +196,7 @@ export default function Home() {
               <Button 
                 variant="outline"
                 onClick={downloadItinerary}
-                className="border-2 border-white hover:bg-white hover:text-foreground text-white px-8 py-4 text-lg font-semibold transition-all duration-300 transform hover:scale-105"
+                className="bg-transparent border-2 border-white hover:bg-white hover:text-foreground text-white px-8 py-4 text-lg font-semibold transition-all duration-300 transform hover:scale-105"
                 data-testid="hero-download"
               >
                 Download Sample Itinerary
@@ -298,8 +308,8 @@ export default function Home() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {features.map((feature, index) => (
               <div key={index} className="text-center group" data-testid={`feature-${index}`}>
-                <div className="w-20 h-20 mx-auto mb-6 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary/20 transition-colors text-4xl">
-                  {feature.icon}
+                <div className="w-20 h-20 mx-auto mb-6 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+                  <feature.icon className="w-9 h-9 text-primary" />
                 </div>
                 <h3 className="text-xl font-bold font-serif text-foreground mb-4">{feature.title}</h3>
                 <p className="text-muted-foreground">{feature.description}</p>

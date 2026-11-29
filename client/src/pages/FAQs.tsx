@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import SEO from "@/lib/seo";
 import { faqs } from "@/data/content";
-import { Search, MessageCircle, Phone, Mail } from "lucide-react";
+import { Search, MessageCircle, Phone, Mail, Calendar, PawPrint, HeartPulse, Backpack, Leaf } from "lucide-react";
 
 export default function FAQs() {
   const [searchTerm, setSearchTerm] = useState("");
@@ -14,12 +14,12 @@ export default function FAQs() {
     window.dispatchEvent(event);
   };
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I%20have%20a%20question%20about%20safaris.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I%20have%20a%20question%20about%20safaris.";
 
   const faqCategories = [
     {
       title: "Booking & Planning",
-      icon: "📅",
+      icon: Calendar,
       faqs: faqs.filter(faq => 
         faq.question.toLowerCase().includes("book") || 
         faq.question.toLowerCase().includes("payment") ||
@@ -28,7 +28,7 @@ export default function FAQs() {
     },
     {
       title: "Safari Experience",
-      icon: "🦁",
+      icon: PawPrint,
       faqs: faqs.filter(faq => 
         faq.question.toLowerCase().includes("wildlife") ||
         faq.question.toLowerCase().includes("time") ||
@@ -37,7 +37,7 @@ export default function FAQs() {
     },
     {
       title: "Safety & Health",
-      icon: "🏥",
+      icon: HeartPulse,
       faqs: faqs.filter(faq => 
         faq.question.toLowerCase().includes("safety") ||
         faq.question.toLowerCase().includes("emt") ||
@@ -46,7 +46,7 @@ export default function FAQs() {
     },
     {
       title: "Practical Information",
-      icon: "🎒",
+      icon: Backpack,
       faqs: faqs.filter(faq => 
         faq.question.toLowerCase().includes("pack") ||
         faq.question.toLowerCase().includes("dietary") ||
@@ -55,7 +55,7 @@ export default function FAQs() {
     },
     {
       title: "Sustainability",
-      icon: "🌱",
+      icon: Leaf,
       faqs: faqs.filter(faq => 
         faq.question.toLowerCase().includes("sustainable") ||
         faq.question.toLowerCase().includes("tourism")
@@ -82,8 +82,8 @@ export default function FAQs() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="faqs-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Safari guides answering questions and providing expert advice"
+            src="/images/impalas-waterhole.jpg"
+            alt="Herd of impalas gathered beside a Botswana waterhole"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>
@@ -127,7 +127,7 @@ export default function FAQs() {
               category.faqs.length > 0 && (
                 <div key={categoryIndex} className="mb-12" data-testid={`faq-category-${categoryIndex}`}>
                   <div className="flex items-center mb-8">
-                    <span className="text-3xl mr-4">{category.icon}</span>
+                    <category.icon className="w-8 h-8 mr-4 text-primary" />
                     <h2 className="text-2xl lg:text-3xl font-bold font-serif text-foreground">{category.title}</h2>
                   </div>
                   
@@ -185,7 +185,7 @@ export default function FAQs() {
             ) : (
               <Card className="p-8 text-center">
                 <CardContent className="p-0">
-                  <div className="text-6xl mb-4">🔍</div>
+                  <Search className="w-12 h-12 mb-4 mx-auto text-primary" />
                   <h3 className="text-xl font-bold mb-2">No results found</h3>
                   <p className="text-muted-foreground mb-4">
                     We couldn't find any FAQs matching your search. Try different keywords or contact us directly.
@@ -238,11 +238,11 @@ export default function FAQs() {
                   Speak directly with our safari experts for detailed planning and personalized recommendations.
                 </p>
                 <a 
-                  href="tel:+26776986450"
+                  href="tel:+26776724642"
                   className="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-primary-foreground px-6 py-3 rounded-lg font-medium transition-colors"
                   data-testid="faq-phone"
                 >
-                  Call +267 76986450
+                  Call +267 76724642
                 </a>
               </CardContent>
             </Card>

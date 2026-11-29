@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { destinations } from "@/data/content";
-import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock, Users, Heart } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock, Users, Heart, Handshake, PawPrint, Moon, Footprints, Globe, Landmark, Route, Building2, Drama, Flame } from "lucide-react";
 
 export default function KhwaiConcession() {
   const destination = destinations.find(d => d.id === "khwai");
@@ -15,7 +15,7 @@ export default function KhwaiConcession() {
 
   if (!destination) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Khwai%20Concession%20safaris.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Khwai%20Concession%20safaris.";
 
   return (
     <>
@@ -85,13 +85,13 @@ export default function KhwaiConcession() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Cultural village visit in Khwai community"
+                src="/images/cheetah-family.jpg"
+                alt="Cheetah and cub resting together in Botswana grassland"
                 className="rounded-lg object-cover h-48"
               />
               <img 
-                src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Night drive wildlife spotting in Khwai"
+                src="/images/giraffe.jpg"
+                alt="Giraffe standing among woodland in the Botswana bush"
                 className="rounded-lg object-cover h-48 mt-8"
               />
             </div>
@@ -114,10 +114,8 @@ export default function KhwaiConcession() {
               <Card key={index} className="text-center p-6" data-testid={`highlight-${index}`}>
                 <CardContent className="p-0">
                   <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                    <span className="text-3xl">
-                      {index === 0 ? "🤝" : index === 1 ? "🦁" : index === 2 ? "🌙" : 
-                       index === 3 ? "🚶" : index === 4 ? "🏛️" : "🌍"}
-                    </span>
+                    {index === 0 ? <Handshake className="w-8 h-8 text-primary" /> : index === 1 ? <PawPrint className="w-8 h-8 text-primary" /> : index === 2 ? <Moon className="w-8 h-8 text-primary" /> :
+                     index === 3 ? <Footprints className="w-8 h-8 text-primary" /> : index === 4 ? <Landmark className="w-8 h-8 text-primary" /> : <Globe className="w-8 h-8 text-primary" />}
                   </div>
                   <h3 className="text-lg font-bold mb-3">{highlight}</h3>
                 </CardContent>
@@ -177,7 +175,7 @@ export default function KhwaiConcession() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🌙</span>
+                <Moon className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Night Drives</h3>
                 <p className="text-muted-foreground text-sm">Spot nocturnal predators and experience the African night like never before with specialized spotlights.</p>
               </CardContent>
@@ -185,7 +183,7 @@ export default function KhwaiConcession() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🚶</span>
+                <Footprints className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Walking Safaris</h3>
                 <p className="text-muted-foreground text-sm">Guided bush walks provide intimate encounters with smaller wildlife and detailed ecosystem education.</p>
               </CardContent>
@@ -193,7 +191,7 @@ export default function KhwaiConcession() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🛣️</span>
+                <Route className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Off-Road Driving</h3>
                 <p className="text-muted-foreground text-sm">Follow animal movements off established tracks for unique sighting opportunities and photography.</p>
               </CardContent>
@@ -201,7 +199,7 @@ export default function KhwaiConcession() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🏘️</span>
+                <Building2 className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Village Visits</h3>
                 <p className="text-muted-foreground text-sm">Experience authentic local culture, traditional crafts, and learn about community conservation efforts.</p>
               </CardContent>
@@ -209,7 +207,7 @@ export default function KhwaiConcession() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🎭</span>
+                <Drama className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Cultural Performances</h3>
                 <p className="text-muted-foreground text-sm">Traditional dances, storytelling, and music performances that preserve local heritage.</p>
               </CardContent>
@@ -217,7 +215,7 @@ export default function KhwaiConcession() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🔥</span>
+                <Flame className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Bush Dinners</h3>
                 <p className="text-muted-foreground text-sm">Enjoy traditional meals prepared by community members in authentic bush settings.</p>
               </CardContent>
@@ -255,7 +253,7 @@ export default function KhwaiConcession() {
                   <div className="text-center">
                     <div className="text-3xl font-bold text-primary mb-2">1,200+</div>
                     <div className="text-lg font-medium text-muted-foreground mb-4">Community Members</div>
-                    <div className="text-3xl">🤝</div>
+                    <Handshake className="w-8 h-8 mx-auto text-primary" />
                   </div>
                 </div>
               </CardContent>

@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { destinations } from "@/data/content";
-import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock, Globe, Landmark, PawPrint, Mountain, Users, Palette, Star, Bike, Sparkles } from "lucide-react";
 
 export default function MakgadikgadiPans() {
   const destination = destinations.find(d => d.id === "makgadikgadi");
@@ -15,7 +15,7 @@ export default function MakgadikgadiPans() {
 
   if (!destination) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Makgadikgadi%20Pans%20safaris.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Makgadikgadi%20Pans%20safaris.";
 
   return (
     <>
@@ -85,13 +85,13 @@ export default function MakgadikgadiPans() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Zebra migration in Makgadikgadi grasslands"
+                src="/images/giraffe.jpg"
+                alt="Giraffe standing in dry Botswana bushland"
                 className="rounded-lg object-cover h-48"
               />
               <img 
-                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Salt pans under starry night sky"
+                src="/images/impalas-waterhole.jpg"
+                alt="Impalas gathering beside a waterhole in open grassland"
                 className="rounded-lg object-cover h-48 mt-8"
               />
             </div>
@@ -114,10 +114,8 @@ export default function MakgadikgadiPans() {
               <Card key={index} className="text-center p-6" data-testid={`highlight-${index}`}>
                 <CardContent className="p-0">
                   <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                    <span className="text-3xl">
-                      {index === 0 ? "🌍" : index === 1 ? "🏛️" : index === 2 ? "🦓" : 
-                       index === 3 ? "🏜️" : index === 4 ? "🐿️" : "👥"}
-                    </span>
+                    {index === 0 ? <Globe className="w-8 h-8 text-primary" /> : index === 1 ? <Landmark className="w-8 h-8 text-primary" /> : index === 2 ? <PawPrint className="w-8 h-8 text-primary" /> :
+                     index === 3 ? <Mountain className="w-8 h-8 text-primary" /> : index === 4 ? <PawPrint className="w-8 h-8 text-primary" /> : <Users className="w-8 h-8 text-primary" />}
                   </div>
                   <h3 className="text-lg font-bold mb-3">{highlight}</h3>
                 </CardContent>
@@ -244,7 +242,7 @@ export default function MakgadikgadiPans() {
                   <div className="text-center">
                     <div className="text-4xl font-bold text-primary mb-2">36,000+</div>
                     <div className="text-lg font-medium text-muted-foreground mb-4">Migrating Animals</div>
-                    <div className="text-3xl">🦓</div>
+                    <PawPrint className="w-8 h-8 mx-auto text-primary" />
                   </div>
                 </div>
               </CardContent>
@@ -266,7 +264,7 @@ export default function MakgadikgadiPans() {
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🏛️</span>
+                <Landmark className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Ancient Sites</h3>
                 <p className="text-muted-foreground text-sm">Archaeological evidence of early human habitation dating back thousands of years.</p>
               </CardContent>
@@ -274,7 +272,7 @@ export default function MakgadikgadiPans() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">👥</span>
+                <Users className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">San Heritage</h3>
                 <p className="text-muted-foreground text-sm">Learn about the traditional knowledge and survival skills of the San people.</p>
               </CardContent>
@@ -282,7 +280,7 @@ export default function MakgadikgadiPans() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🎨</span>
+                <Palette className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Rock Art</h3>
                 <p className="text-muted-foreground text-sm">Ancient rock paintings and engravings tell stories of early human life.</p>
               </CardContent>
@@ -304,7 +302,7 @@ export default function MakgadikgadiPans() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">⭐</span>
+                <Star className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Stargazing</h3>
                 <p className="text-muted-foreground text-sm">Some of the world's darkest skies offer incredible astronomical viewing.</p>
               </CardContent>
@@ -312,7 +310,7 @@ export default function MakgadikgadiPans() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🏍️</span>
+                <Bike className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Quad Biking</h3>
                 <p className="text-muted-foreground text-sm">Explore the salt pans on quad bikes for a thrilling desert adventure.</p>
               </CardContent>
@@ -320,7 +318,7 @@ export default function MakgadikgadiPans() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🐿️</span>
+                <PawPrint className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Meerkat Encounters</h3>
                 <p className="text-muted-foreground text-sm">Visit habituated meerkat colonies for close-up behavioral observations.</p>
               </CardContent>
@@ -328,7 +326,7 @@ export default function MakgadikgadiPans() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🧂</span>
+                <Sparkles className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Salt Harvesting</h3>
                 <p className="text-muted-foreground text-sm">Learn about traditional salt harvesting methods still used today.</p>
               </CardContent>

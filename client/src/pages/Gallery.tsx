@@ -18,131 +18,99 @@ export default function Gallery() {
     { id: "all", label: "All Photos" },
     { id: "wildlife", label: "Wildlife" },
     { id: "landscapes", label: "Landscapes" },
-    { id: "camps", label: "Mobile Camps" },
-    { id: "culture", label: "Culture" },
-    { id: "activities", label: "Activities" }
+    { id: "activities", label: "Safari Experiences" }
   ];
 
   const galleryImages = [
     {
       id: 1,
-      src: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Large elephant herd at Chobe River during golden hour",
-      title: "Elephant Gathering",
-      location: "Chobe National Park",
-      date: "June 2024",
+      src: "/images/hippo-sunset.jpg",
+      alt: "Hippopotamus crossing a calm Botswana waterway at sunset",
+      title: "Hippo at Sunset",
+      location: "Botswana",
+      date: "Jungle Journeys collection",
       category: "wildlife",
-      description: "Over 200 elephants gathered at the Chobe River during the dry season, creating one of Africa's most spectacular wildlife scenes."
+      description: "A hippopotamus moves through still water as the Botswana sky turns pink at sunset."
     },
     {
       id: 2,
-      src: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Sunset over Okavango Delta waterways and islands",
-      title: "Delta Sunset",
+      src: "/images/okavango-aerial.jpg",
+      alt: "Aerial view of the Okavango Delta beneath a safari aircraft wing",
+      title: "Delta from Above",
       location: "Okavango Delta",
-      date: "May 2024",
+      date: "Jungle Journeys collection",
       category: "landscapes",
-      description: "The pristine waterways of the Okavango Delta create mirror-like reflections during the perfect golden hour lighting."
+      description: "The Okavango Delta's winding channels and islands seen from a scenic flight."
     },
     {
       id: 3,
-      src: "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Pride of lions resting in Moremi Game Reserve",
-      title: "Lion Pride",
-      location: "Moremi Game Reserve",
-      date: "July 2024",
+      src: "/images/giraffe.jpg",
+      alt: "Giraffe standing among trees in the Botswana bush",
+      title: "Towering Giraffe",
+      location: "Botswana",
+      date: "Jungle Journeys collection",
       category: "wildlife",
-      description: "A pride of 12 lions including cubs resting in the shade during the heat of the day in Moremi, Botswana's predator capital."
+      description: "A giraffe pauses among acacia woodland during a daytime wildlife drive."
     },
     {
       id: 4,
-      src: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Mobile safari camp setup with dome tents in wilderness",
-      title: "Mobile Camp",
-      location: "Khwai Concession",
-      date: "August 2024",
-      category: "camps",
-      description: "Our comfortable mobile camp setup featuring dome tents and shared facilities in the heart of the African wilderness."
+      src: "/images/lion-cubs.jpg",
+      alt: "Young lion cubs resting together in dappled shade",
+      title: "Lion Cubs at Rest",
+      location: "Botswana",
+      date: "Jungle Journeys collection",
+      category: "wildlife",
+      description: "Curious young cubs shelter with their pride in the cool shade."
     },
     {
       id: 5,
-      src: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Traditional mokoro boats navigating Okavango Delta channels",
-      title: "Mokoro Journey",
-      location: "Okavango Delta",
-      date: "September 2024",
+      src: "/images/elephant-encounter.jpg",
+      alt: "Safari guest watching elephants in a green Botswana floodplain",
+      title: "An Elephant Encounter",
+      location: "Botswana",
+      date: "Jungle Journeys collection",
       category: "activities",
-      description: "Traditional dugout canoes (mokoro) provide silent passage through the crystal-clear waters of the Okavango Delta."
+      description: "A guest takes in a close but respectful elephant sighting during a guided safari."
     },
     {
       id: 6,
-      src: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "San people demonstrating traditional tracking skills",
-      title: "Cultural Exchange",
-      location: "Central Kalahari",
-      date: "April 2024",
-      category: "culture",
-      description: "Learning traditional tracking and survival skills from the San people, keepers of ancient knowledge in the Kalahari Desert."
+      src: "/images/cheetah-family.jpg",
+      alt: "Adult cheetah resting in grass with a young cub",
+      title: "Cheetah Family",
+      location: "Botswana",
+      date: "Jungle Journeys collection",
+      category: "wildlife",
+      description: "A cheetah and cub pause together in open grassland."
     },
     {
       id: 7,
-      src: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Zebra migration across Makgadikgadi Pans",
-      title: "Great Migration",
-      location: "Makgadikgadi Pans",
-      date: "February 2024",
+      src: "/images/lioness-cub.jpg",
+      alt: "Lioness gently carrying her cub through tall grass",
+      title: "A Mother's Care",
+      location: "Botswana",
+      date: "Jungle Journeys collection",
       category: "wildlife",
-      description: "Thousands of zebra and wildebeest cross the flooded Makgadikgadi Pans during Africa's second-largest migration."
+      description: "A lioness carefully carries her cub to safety through the grass."
     },
     {
       id: 8,
-      src: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Starry night sky over Kalahari Desert campfire",
-      title: "Kalahari Stars",
-      location: "Central Kalahari",
-      date: "March 2024",
-      category: "landscapes",
-      description: "The Kalahari Desert offers some of the world's darkest skies, perfect for stargazing around the evening campfire."
+      src: "/images/impalas-waterhole.jpg",
+      alt: "Herd of impalas gathered beside a reflective waterhole",
+      title: "Waterhole Gathering",
+      location: "Botswana",
+      date: "Jungle Journeys collection",
+      category: "wildlife",
+      description: "A herd of impalas gathers at the water's edge, mirrored in the calm surface."
     },
     {
       id: 9,
-      src: "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Leopard in tree during afternoon game drive",
-      title: "Leopard Sighting",
-      location: "Moremi Game Reserve",
-      date: "June 2024",
+      src: "/images/lion-cub-closeup.jpg",
+      alt: "Close portrait of a lion cub resting on an adult lion",
+      title: "Curious Cub",
+      location: "Botswana",
+      date: "Jungle Journeys collection",
       category: "wildlife",
-      description: "A magnificent leopard resting in a sausage tree, demonstrating the incredible predator viewing opportunities in Moremi."
-    },
-    {
-      id: 10,
-      src: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Bush dinner setup under African stars",
-      title: "Bush Dining",
-      location: "Okavango Delta",
-      date: "May 2024",
-      category: "activities",
-      description: "Dining under the African stars with traditional bush cuisine prepared by our expert camp chefs."
-    },
-    {
-      id: 11,
-      src: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Wild dogs hunting in pack formation",
-      title: "Wild Dog Pack",
-      location: "Khwai Concession",
-      date: "July 2024",
-      category: "wildlife",
-      description: "A pack of African wild dogs, one of Africa's most endangered predators, showcasing their incredible teamwork and hunting skills."
-    },
-    {
-      id: 12,
-      src: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      alt: "Aerial view of Okavango Delta from scenic flight",
-      title: "Delta from Above",
-      location: "Okavango Delta",
-      date: "August 2024",
-      category: "landscapes",
-      description: "The intricate waterways and islands of the Okavango Delta revealed from a scenic flight perspective."
+      description: "A young lion peers toward the camera while resting with the pride."
     }
   ];
 
@@ -182,8 +150,8 @@ export default function Gallery() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="gallery-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Wildlife photography on safari in Botswana"
+            src="/images/cheetah-family.jpg"
+            alt="Cheetah and cub photographed on safari in Botswana"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>

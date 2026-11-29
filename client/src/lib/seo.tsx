@@ -14,7 +14,7 @@ export default function SEO({
   title = "Jungle Journeys Mobile Safaris | EMT-Led Botswana Safaris",
   description = "Mobile safaris across Okavango, Chobe, Moremi & more—personally led by a licensed Advanced EMT for unmatched safety and authentic bush experiences.",
   keywords = "Botswana safari, mobile safari, EMT-led safari, Okavango Delta, Chobe National Park, Moremi Game Reserve, authentic safari experience",
-  image = "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=630",
+  image = "/images/okavango-aerial.jpg",
   url,
   type = "website",
   noIndex = false,
@@ -77,7 +77,7 @@ export default function SEO({
           "addressLocality": "Maun",
           "addressCountry": "BW"
         },
-        "telephone": "+267 76986450",
+        "telephone": "+267 76724642",
         "url": "https://www.junglejourneys.co.bw",
         "email": "info@junglejourneys.co.bw"
       },

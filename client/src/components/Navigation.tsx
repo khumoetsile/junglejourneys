@@ -15,7 +15,7 @@ import {
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20plan%20a%20safari.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20plan%20a%20safari.";
 
   const openEnquiryModal = () => {
     const event = new CustomEvent('openEnquiryModal');
@@ -45,7 +45,7 @@ export default function Navigation() {
             <JungleJourneysLogo className="w-10 h-10 lg:w-12 lg:h-12" />
             <div>
               <div className="text-lg lg:text-xl font-bold text-primary font-serif tracking-wide">JUNGLE JOURNEYS</div>
-              <div className="text-xs lg:text-sm text-muted-foreground italic font-serif -mt-1">Your Adventure awaits</div>
+              <div className="text-xs lg:text-sm text-muted-foreground italic font-serif -mt-1">Adventure with Care</div>
             </div>
           </Link>
 

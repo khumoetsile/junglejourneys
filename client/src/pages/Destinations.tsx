@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { destinations } from "@/data/content";
-import { ArrowRight, MapPin, Calendar, Camera } from "lucide-react";
+import { ArrowRight, MapPin, Calendar, Camera, Leaf, PawPrint, Users, Trees } from "lucide-react";
 
 export default function Destinations() {
   const openEnquiryModal = () => {
@@ -23,7 +23,7 @@ export default function Destinations() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="destinations-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+            src="/images/okavango-aerial.jpg"
             alt="Botswana safari destinations panoramic view"
             className="w-full h-full object-cover"
           />
@@ -123,7 +123,7 @@ export default function Destinations() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center" data-testid="highlight-conservation">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🌿</span>
+                <Leaf className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-lg font-bold mb-3">Conservation Success</h3>
               <p className="text-muted-foreground text-sm">Over 40% of the country is protected as parks and reserves, ensuring pristine wilderness.</p>
@@ -131,7 +131,7 @@ export default function Destinations() {
 
             <div className="text-center" data-testid="highlight-wildlife">
               <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🐘</span>
+                <PawPrint className="w-8 h-8 text-secondary" />
               </div>
               <h3 className="text-lg font-bold mb-3">Incredible Wildlife</h3>
               <p className="text-muted-foreground text-sm">Home to Africa's largest elephant population and exceptional predator viewing.</p>
@@ -139,7 +139,7 @@ export default function Destinations() {
 
             <div className="text-center" data-testid="highlight-low-impact">
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                <span className="text-3xl">👥</span>
+                <Users className="w-8 h-8 text-accent-foreground" />
               </div>
               <h3 className="text-lg font-bold mb-3">Low-Impact Tourism</h3>
               <p className="text-muted-foreground text-sm">Sustainable tourism model that limits visitor numbers for authentic experiences.</p>
@@ -147,7 +147,7 @@ export default function Destinations() {
 
             <div className="text-center" data-testid="highlight-diversity">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🏞️</span>
+                <Trees className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-lg font-bold mb-3">Diverse Ecosystems</h3>
               <p className="text-muted-foreground text-sm">From wetlands to deserts, experience dramatically different landscapes and wildlife.</p>
@@ -172,7 +172,7 @@ export default function Destinations() {
             >
               Plan Your Safari
             </Button>
-            <Button asChild variant="outline" className="border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg font-semibold">
+            <Button asChild variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg font-semibold">
               <Link href="/packages" data-testid="destinations-view-packages">View Safari Packages</Link>
             </Button>
           </div>

@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { safariTypes, destinations } from "@/data/content";
-import { Check, ArrowLeft, Calendar, Users, Star, MapPin } from "lucide-react";
+import { Check, ArrowLeft, Calendar, Users, Star, MapPin, Target, Gem } from "lucide-react";
 
 export default function CustomSafaris() {
   const customSafari = safariTypes.find(s => s.id === "custom");
@@ -15,7 +15,7 @@ export default function CustomSafaris() {
 
   if (!customSafari) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20custom%20safari%20experiences.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20custom%20safari%20experiences.";
 
   return (
     <>
@@ -133,7 +133,7 @@ export default function CustomSafaris() {
 
             <Card className="p-6 text-center">
               <CardContent className="p-0">
-                <span className="text-5xl mx-auto mb-4 block">🎯</span>
+                <Target className="w-10 h-10 mx-auto mb-4 text-primary" />
                 <h3 className="text-xl font-bold mb-3">Special Interests</h3>
                 <p className="text-muted-foreground mb-4">Focus on photography, birding, cultural experiences, or specific wildlife sightings.</p>
                 <ul className="text-sm text-muted-foreground space-y-1">
@@ -146,7 +146,7 @@ export default function CustomSafaris() {
 
             <Card className="p-6 text-center">
               <CardContent className="p-0">
-                <span className="text-5xl mx-auto mb-4 block">💎</span>
+                <Gem className="w-10 h-10 mx-auto mb-4 text-primary" />
                 <h3 className="text-xl font-bold mb-3">Luxury Upgrades</h3>
                 <p className="text-muted-foreground mb-4">Add premium touches like private vehicles, spa treatments, or helicopter transfers.</p>
                 <ul className="text-sm text-muted-foreground space-y-1">

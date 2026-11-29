@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { destinations } from "@/data/content";
-import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock, Landmark, Droplet, Sailboat, Bird, PawPrint, Waves } from "lucide-react";
 
 export default function OkavangoDelta() {
   const destination = destinations.find(d => d.id === "okavango-delta");
@@ -15,7 +15,7 @@ export default function OkavangoDelta() {
 
   if (!destination) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Okavango%20Delta%20safaris.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Okavango%20Delta%20safaris.";
 
   return (
     <>
@@ -85,13 +85,13 @@ export default function OkavangoDelta() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Mokoro boats in Okavango Delta channels"
+                src="/images/okavango-aerial.jpg"
+                alt="Aerial view of the Okavango Delta waterways"
                 className="rounded-lg object-cover h-48"
               />
               <img 
-                src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Elephants in Okavango Delta wetlands"
+                src="/images/hippo-sunset.jpg"
+                alt="Hippopotamus crossing a Botswana waterway at sunset"
                 className="rounded-lg object-cover h-48 mt-8"
               />
             </div>
@@ -114,10 +114,8 @@ export default function OkavangoDelta() {
               <Card key={index} className="text-center p-6" data-testid={`highlight-${index}`}>
                 <CardContent className="p-0">
                   <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                    <span className="text-3xl">
-                      {index === 0 ? "🏛️" : index === 1 ? "💧" : index === 2 ? "🛶" : 
-                       index === 3 ? "🦅" : index === 4 ? "🦁" : "🌊"}
-                    </span>
+                    {index === 0 ? <Landmark className="w-8 h-8 text-primary" /> : index === 1 ? <Droplet className="w-8 h-8 text-primary" /> : index === 2 ? <Sailboat className="w-8 h-8 text-primary" /> :
+                     index === 3 ? <Bird className="w-8 h-8 text-primary" /> : index === 4 ? <PawPrint className="w-8 h-8 text-primary" /> : <Waves className="w-8 h-8 text-primary" />}
                   </div>
                   <h3 className="text-lg font-bold mb-3">{highlight}</h3>
                 </CardContent>

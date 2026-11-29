@@ -10,7 +10,7 @@ export default function Safety() {
     window.dispatchEvent(event);
   };
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20learn%20about%20your%20safety%20protocols.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20learn%20about%20your%20safety%20protocols.";
 
   const safetyFeatures = [
     {
@@ -137,8 +137,8 @@ export default function Safety() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="safety-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Professional EMT medical equipment and safety protocols in safari setting"
+            src="/images/elephant-encounter.jpg"
+            alt="Safari guest observing elephants during a professionally guided excursion"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>

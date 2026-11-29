@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { safariTypes } from "@/data/content";
-import { Check, ArrowLeft, Calendar, Users, MapPin } from "lucide-react";
+import { Check, ArrowLeft, Calendar, Users, MapPin, Tent, ShowerHead, UtensilsCrossed, Flame, Car, Zap } from "lucide-react";
 
 export default function BudgetSafaris() {
   const budgetSafari = safariTypes.find(s => s.id === "budget");
@@ -15,7 +15,7 @@ export default function BudgetSafaris() {
 
   if (!budgetSafari) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20budget%20mobile%20safaris.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20budget%20mobile%20safaris.";
 
   return (
     <>
@@ -131,7 +131,7 @@ export default function BudgetSafaris() {
             <Card className="text-center p-6">
               <CardContent className="p-0">
                 <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                  <span className="text-3xl">🏕️</span>
+                  <Tent className="w-8 h-8 text-primary" />
                 </div>
                 <h3 className="text-xl font-bold mb-3">Dome Tents</h3>
                 <p className="text-muted-foreground">Spacious, weather-resistant dome tents with comfortable bedding and camping furniture.</p>
@@ -141,7 +141,7 @@ export default function BudgetSafaris() {
             <Card className="text-center p-6">
               <CardContent className="p-0">
                 <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                  <span className="text-3xl">🚿</span>
+                  <ShowerHead className="w-8 h-8 text-secondary" />
                 </div>
                 <h3 className="text-xl font-bold mb-3">Shared Ablutions</h3>
                 <p className="text-muted-foreground">Clean, well-maintained toilet and shower facilities shared among the group.</p>
@@ -151,7 +151,7 @@ export default function BudgetSafaris() {
             <Card className="text-center p-6">
               <CardContent className="p-0">
                 <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                  <span className="text-3xl">🍽️</span>
+                  <UtensilsCrossed className="w-8 h-8 text-accent-foreground" />
                 </div>
                 <h3 className="text-xl font-bold mb-3">Bush Cuisine</h3>
                 <p className="text-muted-foreground">Hearty, nutritious meals prepared by experienced bush chefs using fresh local ingredients.</p>
@@ -161,7 +161,7 @@ export default function BudgetSafaris() {
             <Card className="text-center p-6">
               <CardContent className="p-0">
                 <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                  <span className="text-3xl">🔥</span>
+                  <Flame className="w-8 h-8 text-primary" />
                 </div>
                 <h3 className="text-xl font-bold mb-3">Campfire Area</h3>
                 <p className="text-muted-foreground">Central campfire for evening gatherings, stories, and stargazing experiences.</p>
@@ -171,7 +171,7 @@ export default function BudgetSafaris() {
             <Card className="text-center p-6">
               <CardContent className="p-0">
                 <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                  <span className="text-3xl">🚗</span>
+                  <Car className="w-8 h-8 text-secondary" />
                 </div>
                 <h3 className="text-xl font-bold mb-3">Safari Vehicles</h3>
                 <p className="text-muted-foreground">Well-maintained 4x4 vehicles with pop-up roofs for optimal game viewing.</p>
@@ -181,7 +181,7 @@ export default function BudgetSafaris() {
             <Card className="text-center p-6">
               <CardContent className="p-0">
                 <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                  <span className="text-3xl">⚡</span>
+                  <Zap className="w-8 h-8 text-accent-foreground" />
                 </div>
                 <h3 className="text-xl font-bold mb-3">Solar Power</h3>
                 <p className="text-muted-foreground">Environmentally friendly solar charging stations for cameras and devices.</p>
@@ -204,8 +204,8 @@ export default function BudgetSafaris() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
-                alt="Moremi Game Reserve wildlife viewing"
+                src="/images/lion-cubs.jpg"
+                alt="Young lion cubs resting together during a safari sighting"
                 className="w-full h-48 object-cover"
               />
               <CardContent className="p-6">
@@ -220,8 +220,8 @@ export default function BudgetSafaris() {
 
             <Card className="overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
-                alt="Khwai Concession community area"
+                src="/images/cheetah-family.jpg"
+                alt="Cheetah and cub resting in Botswana grassland"
                 className="w-full h-48 object-cover"
               />
               <CardContent className="p-6">
@@ -236,8 +236,8 @@ export default function BudgetSafaris() {
 
             <Card className="overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250"
-                alt="Chobe riverfront elephants"
+                src="/images/elephant-encounter.jpg"
+                alt="Safari guest watching elephants in a Botswana floodplain"
                 className="w-full h-48 object-cover"
               />
               <CardContent className="p-6">

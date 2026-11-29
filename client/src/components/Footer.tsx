@@ -50,10 +50,10 @@ export default function Footer() {
           {/* Company Info */}
           <div className="lg:col-span-1">
             <div className="flex items-center mb-6">
-              <JungleJourneysLogo className="w-10 h-10 text-accent mr-3" />
+              <JungleJourneysLogo className="w-10 h-10 mr-3" />
               <div>
                 <div className="text-lg font-bold text-accent font-serif">JUNGLE JOURNEYS</div>
-                <div className="text-xs text-gray-300 italic font-serif">Your Adventure awaits</div>
+                <div className="text-xs text-gray-300 italic font-serif">Adventure with Care</div>
               </div>
             </div>
             <p className="text-gray-300 mb-4 text-sm">
@@ -72,6 +72,15 @@ export default function Footer() {
                 </svg>
               </a>
             </div>
+            <a
+              href="https://www.safaribooking.com"
+              className="inline-block mt-4 text-xs text-gray-300 hover:text-accent transition-colors"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="safaribooking-link"
+            >
+              Listed on SafariBooking.com
+            </a>
           </div>
 
           {/* Quick Links */}
@@ -108,7 +117,7 @@ export default function Footer() {
                 </svg>
                 <div>
                   <p className="text-gray-300">Phone/WhatsApp</p>
-                  <a href="tel:+26776986450" className="text-white hover:text-accent transition-colors" data-testid="footer-phone">+267 76986450</a>
+                  <a href="tel:+26776724642" className="text-white hover:text-accent transition-colors" data-testid="footer-phone">+267 76724642</a>
                 </div>
               </div>
               <div className="flex items-start">

@@ -7,7 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import SEO from "@/lib/seo";
 import { siteConfig } from "@/data/content";
-import { MapPin, Phone, Mail, Clock, MessageCircle, Send } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, MessageCircle, Send, ClipboardList, Siren } from "lucide-react";
 import { useMutation } from "@tanstack/react-query";
 import { sendContactEmailViaBridge } from "@/lib/sendContactEmail";
 import { useToast } from "@/hooks/use-toast";
@@ -86,8 +86,8 @@ export default function Contact() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="contact-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Contact Jungle Journeys safari team in Maun, Botswana office"
+            src="/images/elephant-encounter.jpg"
+            alt="Safari guest watching elephants in the Botswana wilderness"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>
@@ -287,7 +287,7 @@ export default function Contact() {
                   <CardContent className="p-0">
                     <div className="flex items-start space-x-4">
                       <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                        <span className="text-2xl">📋</span>
+                        <ClipboardList className="w-6 h-6 text-primary" />
                       </div>
                       <div className="flex-1">
                         <h3 className="text-lg font-bold mb-2">Safari Planning Form</h3>
@@ -351,7 +351,7 @@ export default function Contact() {
                 <Card className="p-6 bg-accent/10 border-accent">
                   <CardContent className="p-0">
                     <div className="text-center">
-                      <span className="text-3xl mb-3 block">🚨</span>
+                      <Siren className="w-8 h-8 mb-3 mx-auto text-accent-foreground" />
                       <h3 className="text-lg font-bold mb-2 text-accent-foreground">Emergency Contact</h3>
                       <p className="text-muted-foreground text-sm mb-3">
                         For safari emergencies or urgent assistance when traveling with us.

@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
-import { Shield, Heart, Users, Award, MapPin, Phone, Mail } from "lucide-react";
+import { Shield, Heart, Users, Award, MapPin, Phone, Mail, Leaf } from "lucide-react";
 
 export default function About() {
   const openEnquiryModal = () => {
@@ -22,8 +22,8 @@ export default function About() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="about-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Safari guide in Botswana wilderness with binoculars"
+            src="/images/cheetah-family.jpg"
+            alt="Cheetah and cub resting together in Botswana grassland"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>
@@ -59,13 +59,13 @@ export default function About() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Safari camp setup in African wilderness"
+                src="/images/giraffe.jpg"
+                alt="Giraffe standing among trees in the Botswana bush"
                 className="rounded-lg object-cover h-48"
               />
               <img 
-                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Professional safari guide with wildlife knowledge"
+                src="/images/cheetah-family.jpg"
+                alt="Cheetah and cub photographed during a Botswana safari"
                 className="rounded-lg object-cover h-48 mt-8"
               />
             </div>
@@ -168,7 +168,7 @@ export default function About() {
 
             <div className="text-center" data-testid="value-sustainability">
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                <span className="text-2xl">🌱</span>
+                <Leaf className="w-6 h-6 text-accent-foreground" />
               </div>
               <h3 className="text-xl font-bold font-serif mb-3">Sustainability</h3>
               <p className="text-muted-foreground">Low-impact practices that benefit conservation and local communities.</p>
@@ -252,8 +252,8 @@ export default function About() {
               <CardContent className="p-0">
                 <Phone className="w-8 h-8 text-primary mx-auto mb-4" />
                 <h3 className="text-lg font-bold mb-2">Phone/WhatsApp</h3>
-                <a href="tel:+26776986450" className="text-primary hover:underline" data-testid="contact-phone">
-                  +267 76986450
+                <a href="tel:+26776724642" className="text-primary hover:underline" data-testid="contact-phone">
+                  +267 76724642
                 </a>
               </CardContent>
             </Card>

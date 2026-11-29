@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { safariTypes } from "@/data/content";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, HeartPulse, Compass, Scale, Tent, Leaf, Heart } from "lucide-react";
 
 export default function Safaris() {
   const openEnquiryModal = () => {
@@ -23,8 +23,8 @@ export default function Safaris() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="safaris-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Mobile safari camp in Botswana wilderness with acacia trees"
+            src="/images/cheetah-family.jpg"
+            alt="Cheetah and cub resting in Botswana grassland"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>
@@ -111,7 +111,7 @@ export default function Safaris() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="text-center" data-testid="feature-emt-led">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🏥</span>
+                <HeartPulse className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-xl font-bold font-serif mb-3">EMT-Led Safety</h3>
               <p className="text-muted-foreground">Every safari is personally led by our licensed Advanced EMT for unmatched medical preparedness.</p>
@@ -119,7 +119,7 @@ export default function Safaris() {
 
             <div className="text-center" data-testid="feature-local-guides">
               <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🗺️</span>
+                <Compass className="w-8 h-8 text-secondary" />
               </div>
               <h3 className="text-xl font-bold font-serif mb-3">Expert Local Knowledge</h3>
               <p className="text-muted-foreground">Our guides have deep knowledge of wildlife behavior, terrain, and local cultures.</p>
@@ -127,7 +127,7 @@ export default function Safaris() {
 
             <div className="text-center" data-testid="feature-flexible">
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                <span className="text-3xl">⚖️</span>
+                <Scale className="w-8 h-8 text-accent-foreground" />
               </div>
               <h3 className="text-xl font-bold font-serif mb-3">Flexible Options</h3>
               <p className="text-muted-foreground">Packages for every budget and travel style, from budget adventures to luxury experiences.</p>
@@ -135,7 +135,7 @@ export default function Safaris() {
 
             <div className="text-center" data-testid="feature-authentic">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🏕️</span>
+                <Tent className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-xl font-bold font-serif mb-3">Authentic Experiences</h3>
               <p className="text-muted-foreground">Real wilderness adventures with thoughtful touches that ensure comfort.</p>
@@ -143,7 +143,7 @@ export default function Safaris() {
 
             <div className="text-center" data-testid="feature-sustainable">
               <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🌱</span>
+                <Leaf className="w-8 h-8 text-secondary" />
               </div>
               <h3 className="text-xl font-bold font-serif mb-3">Sustainable Practices</h3>
               <p className="text-muted-foreground">Low-impact camping and community partnerships that benefit conservation.</p>
@@ -151,7 +151,7 @@ export default function Safaris() {
 
             <div className="text-center" data-testid="feature-personalized">
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                <span className="text-3xl">❤️</span>
+                <Heart className="w-8 h-8 text-accent-foreground" />
               </div>
               <h3 className="text-xl font-bold font-serif mb-3">Personal Attention</h3>
               <p className="text-muted-foreground">You're never just a booking number - every guest receives individual care.</p>
@@ -176,7 +176,7 @@ export default function Safaris() {
             >
               Plan Your Safari
             </Button>
-            <Button asChild variant="outline" className="border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg font-semibold">
+            <Button asChild variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg font-semibold">
               <Link href="/packages" data-testid="safaris-view-packages">View Sample Packages</Link>
             </Button>
           </div>

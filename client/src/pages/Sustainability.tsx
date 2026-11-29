@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
-import { Leaf, Heart, Users, Award, Recycle, Globe, TreePine, Droplets } from "lucide-react";
+import { Leaf, Heart, Users, Award, Recycle, Globe, TreePine, Droplets, GraduationCap, Palette, BookOpen, Gift, Camera } from "lucide-react";
 
 export default function Sustainability() {
   const openEnquiryModal = () => {
@@ -10,7 +10,7 @@ export default function Sustainability() {
     window.dispatchEvent(event);
   };
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20learn%20about%20your%20sustainability%20practices.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20learn%20about%20your%20sustainability%20practices.";
 
   const sustainabilityPillars = [
     {
@@ -141,8 +141,8 @@ export default function Sustainability() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="sustainability-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Sustainable tourism practices in Botswana wilderness conservation"
+            src="/images/impalas-waterhole.jpg"
+            alt="Impalas gathering at a reflective Botswana waterhole"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>
@@ -306,7 +306,7 @@ export default function Sustainability() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🎓</span>
+                <GraduationCap className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Educational Visits</h3>
                 <p className="text-sm text-muted-foreground">Optional visits to local schools and community projects to see conservation education in action.</p>
               </CardContent>
@@ -314,7 +314,7 @@ export default function Sustainability() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🎨</span>
+                <Palette className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Cultural Purchases</h3>
                 <p className="text-sm text-muted-foreground">Support local artisans by purchasing authentic crafts directly from community members.</p>
               </CardContent>
@@ -322,7 +322,7 @@ export default function Sustainability() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">📚</span>
+                <BookOpen className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Learning Programs</h3>
                 <p className="text-sm text-muted-foreground">Participate in conservation education sessions about wildlife protection and ecosystem health.</p>
               </CardContent>
@@ -330,7 +330,7 @@ export default function Sustainability() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">💝</span>
+                <Gift className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Donation Matching</h3>
                 <p className="text-sm text-muted-foreground">We match guest donations to approved conservation and community development projects.</p>
               </CardContent>
@@ -338,7 +338,7 @@ export default function Sustainability() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">📸</span>
+                <Camera className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Citizen Science</h3>
                 <p className="text-sm text-muted-foreground">Contribute wildlife photos and sighting data to research databases and monitoring programs.</p>
               </CardContent>
@@ -346,7 +346,7 @@ export default function Sustainability() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🌱</span>
+                <Leaf className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Carbon Offsetting</h3>
                 <p className="text-sm text-muted-foreground">Optional carbon offset programs through verified tree planting and renewable energy projects.</p>
               </CardContent>

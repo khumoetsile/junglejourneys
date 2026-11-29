@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { packages } from "@/data/content";
-import { ArrowRight, Check, Clock, Users, MapPin, Star } from "lucide-react";
+import { ArrowRight, Check, Clock, Users, MapPin, Star, Tent, DollarSign, ClipboardList, HeartPulse, Target, Handshake, Phone } from "lucide-react";
 
 export default function Packages() {
   const openEnquiryModal = () => {
@@ -11,7 +11,7 @@ export default function Packages() {
     window.dispatchEvent(event);
   };
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20safari%20packages.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20safari%20packages.";
 
   return (
     <>
@@ -25,8 +25,8 @@ export default function Packages() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="packages-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Safari package itineraries with mobile camp setup in Botswana"
+            src="/images/impalas-waterhole.jpg"
+            alt="Impalas gathered at a waterhole on a Botswana safari"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>
@@ -157,7 +157,7 @@ export default function Packages() {
             <Card className="text-center p-6">
               <CardContent className="p-0">
                 <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                  <span className="text-3xl">🏕️</span>
+                  <Tent className="w-8 h-8 text-primary" />
                 </div>
                 <h3 className="text-lg font-bold mb-3">Budget Safaris</h3>
                 <p className="text-sm text-muted-foreground mb-4">Comfortable camping with shared facilities and authentic bush experiences.</p>
@@ -222,7 +222,7 @@ export default function Packages() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="text-center">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">💰</span>
+                <DollarSign className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-xl font-bold mb-3">Better Value</h3>
               <p className="text-muted-foreground">Package pricing offers significant savings compared to booking components separately.</p>
@@ -230,7 +230,7 @@ export default function Packages() {
 
             <div className="text-center">
               <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">📋</span>
+                <ClipboardList className="w-8 h-8 text-secondary" />
               </div>
               <h3 className="text-xl font-bold mb-3">Hassle-Free Planning</h3>
               <p className="text-muted-foreground">Everything is organized for you - accommodation, meals, activities, and transportation.</p>
@@ -238,7 +238,7 @@ export default function Packages() {
 
             <div className="text-center">
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🏥</span>
+                <HeartPulse className="w-8 h-8 text-accent-foreground" />
               </div>
               <h3 className="text-xl font-bold mb-3">EMT Safety Included</h3>
               <p className="text-muted-foreground">Professional medical support and safety protocols included in every package.</p>
@@ -246,7 +246,7 @@ export default function Packages() {
 
             <div className="text-center">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🎯</span>
+                <Target className="w-8 h-8 text-primary" />
               </div>
               <h3 className="text-xl font-bold mb-3">Proven Itineraries</h3>
               <p className="text-muted-foreground">Time-tested routes and timing optimized for the best wildlife viewing experiences.</p>
@@ -254,7 +254,7 @@ export default function Packages() {
 
             <div className="text-center">
               <div className="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
-                <span className="text-3xl">🤝</span>
+                <Handshake className="w-8 h-8 text-secondary" />
               </div>
               <h3 className="text-xl font-bold mb-3">Local Expertise</h3>
               <p className="text-muted-foreground">Benefit from our deep local knowledge and established relationships with communities.</p>
@@ -262,7 +262,7 @@ export default function Packages() {
 
             <div className="text-center">
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/20 rounded-full flex items-center justify-center">
-                <span className="text-3xl">📞</span>
+                <Phone className="w-8 h-8 text-accent-foreground" />
               </div>
               <h3 className="text-xl font-bold mb-3">24/7 Support</h3>
               <p className="text-muted-foreground">Round-the-clock assistance throughout your safari with dedicated support team.</p>

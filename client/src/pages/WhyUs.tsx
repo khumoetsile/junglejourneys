@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
-import { Shield, Heart, Users, Award, Leaf, Star, Phone, MapPin, Clock } from "lucide-react";
+import { Shield, Heart, Users, Award, Leaf, Star, Phone, MapPin, Clock, Check, X } from "lucide-react";
 
 export default function WhyUs() {
   const openEnquiryModal = () => {
@@ -10,7 +10,7 @@ export default function WhyUs() {
     window.dispatchEvent(event);
   };
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20learn%20more%20about%20your%20safari%20services.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20learn%20more%20about%20your%20safari%20services.";
 
   const features = [
     {
@@ -141,8 +141,8 @@ export default function WhyUs() {
       <section className="relative py-32 pt-24 overflow-hidden" data-testid="why-us-hero">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-            alt="Professional safari guide with wildlife expertise in Botswana wilderness"
+            src="/images/elephant-encounter.jpg"
+            alt="Safari guest enjoying a guided elephant encounter in Botswana"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50"></div>
@@ -344,32 +344,32 @@ export default function WhyUs() {
                   <tbody>
                     <tr className="border-b">
                       <td className="p-4 font-medium">EMT-Led Safaris</td>
-                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">✓</div></td>
-                      <td className="p-4 text-center"><div className="w-6 h-6 bg-red-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">✗</div></td>
+                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm"><Check className="w-4 h-4" /></div></td>
+                      <td className="p-4 text-center"><div className="w-6 h-6 bg-red-500 rounded-full mx-auto flex items-center justify-center text-white text-sm"><X className="w-4 h-4" /></div></td>
                     </tr>
                     <tr className="border-b bg-muted/20">
                       <td className="p-4 font-medium">24/7 Medical Support</td>
-                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">✓</div></td>
+                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm"><Check className="w-4 h-4" /></div></td>
                       <td className="p-4 text-center"><div className="w-6 h-6 bg-yellow-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">~</div></td>
                     </tr>
                     <tr className="border-b">
                       <td className="p-4 font-medium">Personalized Service</td>
-                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">✓</div></td>
+                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm"><Check className="w-4 h-4" /></div></td>
                       <td className="p-4 text-center"><div className="w-6 h-6 bg-yellow-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">~</div></td>
                     </tr>
                     <tr className="border-b bg-muted/20">
                       <td className="p-4 font-medium">Community Partnerships</td>
-                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">✓</div></td>
+                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm"><Check className="w-4 h-4" /></div></td>
                       <td className="p-4 text-center"><div className="w-6 h-6 bg-yellow-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">~</div></td>
                     </tr>
                     <tr className="border-b">
                       <td className="p-4 font-medium">Flexible Budget Options</td>
-                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">✓</div></td>
-                      <td className="p-4 text-center"><div className="w-6 h-6 bg-red-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">✗</div></td>
+                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm"><Check className="w-4 h-4" /></div></td>
+                      <td className="p-4 text-center"><div className="w-6 h-6 bg-red-500 rounded-full mx-auto flex items-center justify-center text-white text-sm"><X className="w-4 h-4" /></div></td>
                     </tr>
                     <tr className="bg-muted/20">
                       <td className="p-4 font-medium">Sustainable Practices</td>
-                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">✓</div></td>
+                      <td className="p-4 text-center"><div className="w-6 h-6 bg-green-500 rounded-full mx-auto flex items-center justify-center text-white text-sm"><Check className="w-4 h-4" /></div></td>
                       <td className="p-4 text-center"><div className="w-6 h-6 bg-yellow-500 rounded-full mx-auto flex items-center justify-center text-white text-sm">~</div></td>
                     </tr>
                   </tbody>

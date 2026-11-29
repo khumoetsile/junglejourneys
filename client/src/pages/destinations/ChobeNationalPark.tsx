@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { destinations } from "@/data/content";
-import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock, PawPrint, Ship, Sunset, Trees, Waves, Bird } from "lucide-react";
 
 export default function ChobeNationalPark() {
   const destination = destinations.find(d => d.id === "chobe");
@@ -15,7 +15,7 @@ export default function ChobeNationalPark() {
 
   if (!destination) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Chobe%20National%20Park%20safaris.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Chobe%20National%20Park%20safaris.";
 
   return (
     <>
@@ -85,13 +85,13 @@ export default function ChobeNationalPark() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Massive elephant herd drinking at Chobe River"
+                src="/images/elephant-encounter.jpg"
+                alt="Safari guest watching elephants in a Botswana floodplain"
                 className="rounded-lg object-cover h-48"
               />
               <img 
-                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Sunset boat cruise on Chobe River"
+                src="/images/hippo-sunset.jpg"
+                alt="Hippopotamus moving through calm water at sunset"
                 className="rounded-lg object-cover h-48 mt-8"
               />
             </div>
@@ -114,10 +114,8 @@ export default function ChobeNationalPark() {
               <Card key={index} className="text-center p-6" data-testid={`highlight-${index}`}>
                 <CardContent className="p-0">
                   <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                    <span className="text-3xl">
-                      {index === 0 ? "🐘" : index === 1 ? "🚤" : index === 2 ? "🌅" : 
-                       index === 3 ? "🏞️" : index === 4 ? "🦁" : "📅"}
-                    </span>
+                    {index === 0 ? <PawPrint className="w-8 h-8 text-primary" /> : index === 1 ? <Ship className="w-8 h-8 text-primary" /> : index === 2 ? <Sunset className="w-8 h-8 text-primary" /> :
+                     index === 3 ? <Trees className="w-8 h-8 text-primary" /> : index === 4 ? <PawPrint className="w-8 h-8 text-primary" /> : <Calendar className="w-8 h-8 text-primary" />}
                   </div>
                   <h3 className="text-lg font-bold mb-3">{highlight}</h3>
                 </CardContent>
@@ -225,7 +223,7 @@ export default function ChobeNationalPark() {
           <div className="grid md:grid-cols-3 gap-8">
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🌊</span>
+                <Waves className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Water-Based Game Viewing</h3>
                 <p className="text-muted-foreground text-sm">Get closer to elephants, hippos, and crocodiles than possible on land, offering unique photographic opportunities.</p>
               </CardContent>
@@ -233,7 +231,7 @@ export default function ChobeNationalPark() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🌅</span>
+                <Sunset className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Spectacular Sunsets</h3>
                 <p className="text-muted-foreground text-sm">The Chobe River provides the perfect backdrop for unforgettable African sunsets with silhouetted wildlife.</p>
               </CardContent>
@@ -241,7 +239,7 @@ export default function ChobeNationalPark() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-4xl mb-4 block">🦅</span>
+                <Bird className="w-9 h-9 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Incredible Birdlife</h3>
                 <p className="text-muted-foreground text-sm">Over 450 bird species call the Chobe area home, making it a paradise for birding enthusiasts.</p>
               </CardContent>
@@ -279,7 +277,7 @@ export default function ChobeNationalPark() {
                   <div className="text-center">
                     <div className="text-5xl font-bold text-primary mb-2">50,000+</div>
                     <div className="text-lg font-medium text-muted-foreground">Elephants Protected</div>
-                    <div className="text-3xl mt-4">🐘</div>
+                    <PawPrint className="w-8 h-8 mt-4 mx-auto text-primary" />
                   </div>
                 </div>
               </CardContent>

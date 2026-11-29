@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import SEO from "@/lib/seo";
 import { destinations } from "@/data/content";
-import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Eye, Camera, Clock, PawPrint, Globe, Palmtree, TreeDeciduous, Landmark } from "lucide-react";
 
 export default function MoremiGameReserve() {
   const destination = destinations.find(d => d.id === "moremi");
@@ -15,7 +15,7 @@ export default function MoremiGameReserve() {
 
   if (!destination) return null;
 
-  const whatsappUrl = "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Moremi%20Game%20Reserve%20safaris.";
+  const whatsappUrl = "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20enquire%20about%20Moremi%20Game%20Reserve%20safaris.";
 
   return (
     <>
@@ -85,13 +85,13 @@ export default function MoremiGameReserve() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Lions resting in Moremi Game Reserve"
+                src="/images/lion-cubs.jpg"
+                alt="Young lion cubs resting together in dappled shade"
                 className="rounded-lg object-cover h-48"
               />
               <img 
-                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-                alt="Leopard in tree in Moremi wilderness"
+                src="/images/cheetah-family.jpg"
+                alt="Cheetah and cub resting together in grassland"
                 className="rounded-lg object-cover h-48 mt-8"
               />
             </div>
@@ -114,10 +114,8 @@ export default function MoremiGameReserve() {
               <Card key={index} className="text-center p-6" data-testid={`highlight-${index}`}>
                 <CardContent className="p-0">
                   <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
-                    <span className="text-3xl">
-                      {index === 0 ? "🦁" : index === 1 ? "👁️" : index === 2 ? "🌍" : 
-                       index === 3 ? "🏝️" : index === 4 ? "🌳" : "🏛️"}
-                    </span>
+                    {index === 0 ? <PawPrint className="w-8 h-8 text-primary" /> : index === 1 ? <Eye className="w-8 h-8 text-primary" /> : index === 2 ? <Globe className="w-8 h-8 text-primary" /> :
+                     index === 3 ? <Palmtree className="w-8 h-8 text-primary" /> : index === 4 ? <TreeDeciduous className="w-8 h-8 text-primary" /> : <Landmark className="w-8 h-8 text-primary" />}
                   </div>
                   <h3 className="text-lg font-bold mb-3">{highlight}</h3>
                 </CardContent>
@@ -177,7 +175,7 @@ export default function MoremiGameReserve() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-5xl mb-4 block">🦁</span>
+                <PawPrint className="w-10 h-10 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Lions</h3>
                 <p className="text-sm text-muted-foreground">Large prides roam the grasslands and woodlands, often seen during daylight hours.</p>
               </CardContent>
@@ -185,7 +183,7 @@ export default function MoremiGameReserve() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-5xl mb-4 block">🐆</span>
+                <PawPrint className="w-10 h-10 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Leopards</h3>
                 <p className="text-sm text-muted-foreground">Excellent leopard sightings, especially in the riverine forests and woodland areas.</p>
               </CardContent>
@@ -193,7 +191,7 @@ export default function MoremiGameReserve() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-5xl mb-4 block">🐕</span>
+                <PawPrint className="w-10 h-10 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Wild Dogs</h3>
                 <p className="text-sm text-muted-foreground">Moremi hosts one of Botswana's most successful wild dog populations.</p>
               </CardContent>
@@ -201,7 +199,7 @@ export default function MoremiGameReserve() {
 
             <Card className="text-center p-6">
               <CardContent className="p-0">
-                <span className="text-5xl mb-4 block">🐾</span>
+                <PawPrint className="w-10 h-10 mb-4 mx-auto text-primary" />
                 <h3 className="text-lg font-bold mb-3">Cheetahs</h3>
                 <p className="text-sm text-muted-foreground">Open grasslands provide perfect hunting grounds for these speed specialists.</p>
               </CardContent>
@@ -240,7 +238,7 @@ export default function MoremiGameReserve() {
                   <div className="text-center">
                     <div className="text-3xl font-bold text-primary mb-2">70km</div>
                     <div className="text-lg font-medium text-muted-foreground mb-4">Length of Island</div>
-                    <div className="text-3xl">🏝️</div>
+                    <Palmtree className="w-8 h-8 mx-auto text-primary" />
                   </div>
                 </div>
               </CardContent>

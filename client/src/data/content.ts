@@ -1,10 +1,10 @@
 export const siteConfig = {
   name: "Jungle Journeys Mobile Safaris",
-  tagline: "Your Adventure awaits",
-  phone: "+267 76986450",
+  tagline: "Adventure with Care",
+  phone: "+267 76724642",
   email: "info@junglejourneys.co.bw",
   address: "Maun, Botswana",
-  whatsappUrl: "https://wa.me/26776986450?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20plan%20a%20safari.",
+  whatsappUrl: "https://wa.me/26776724642?text=Hi%20Jungle%20Journeys,%20I'd%20like%20to%20plan%20a%20safari.",
   social: {
     facebook: "#",
     instagram: "#", 
@@ -27,8 +27,8 @@ export const safariTypes = [
       "Small group sizes (max 8 people)",
       "All meals and beverages included"
     ],
-    pricing: "From $280 per person",
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    pricing: "From $350 per person",
+    image: "/images/impalas-waterhole.jpg"
   },
   {
     id: "custom",
@@ -45,7 +45,7 @@ export const safariTypes = [
       "Special interest activities"
     ],
     pricing: "From $580 per person",
-    image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/cheetah-family.jpg"
   },
   {
     id: "day-trips",
@@ -62,7 +62,7 @@ export const safariTypes = [
       "Professional guide included"
     ],
     pricing: "From $120 per person",
-    image: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/giraffe.jpg"
   },
   {
     id: "corporate",
@@ -79,7 +79,7 @@ export const safariTypes = [
       "Customized itineraries"
     ],
     pricing: "Custom pricing available",
-    image: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/okavango-aerial.jpg"
   }
 ];
 
@@ -101,7 +101,7 @@ export const destinations = [
     bestTime: "May to September (dry season)",
     wildlife: ["Elephants", "Lions", "Leopards", "Buffalo", "Wild Dogs", "Hippos", "Crocodiles", "Antelope species"],
     activities: ["Game drives", "Mokoro trips", "Walking safaris", "Bird watching", "Photography", "Cultural visits"],
-    image: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    image: "/images/okavango-aerial.jpg"
   },
   {
     id: "chobe",
@@ -120,7 +120,7 @@ export const destinations = [
     bestTime: "April to October (dry season)",
     wildlife: ["Elephants", "Lions", "Leopards", "Buffalo", "Wild Dogs", "Hippos", "Crocodiles", "Sable Antelope"],
     activities: ["Game drives", "Boat cruises", "Sunset river trips", "Walking safaris", "Photography", "Fishing"],
-    image: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    image: "/images/giraffe.jpg"
   },
   {
     id: "moremi",
@@ -139,7 +139,7 @@ export const destinations = [
     bestTime: "May to September (dry season)",
     wildlife: ["Lions", "Leopards", "Cheetahs", "Wild Dogs", "Elephants", "Buffalo", "Hippos", "Crocodiles"],
     activities: ["Game drives", "Walking safaris", "Mokoro trips", "Bird watching", "Photography", "Night drives"],
-    image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    image: "/images/lion-cubs.jpg"
   },
   {
     id: "khwai", 
@@ -158,7 +158,7 @@ export const destinations = [
     bestTime: "April to October (dry season)",
     wildlife: ["Lions", "Leopards", "Wild Dogs", "Elephants", "Buffalo", "Hippos", "Hyenas", "Antelope species"],
     activities: ["Game drives", "Night drives", "Walking safaris", "Cultural visits", "Photography", "Bird watching"],
-    image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    image: "/images/cheetah-family.jpg"
   },
   {
     id: "makgadikgadi",
@@ -177,7 +177,7 @@ export const destinations = [
     bestTime: "November to April (wet season for migration)",
     wildlife: ["Zebra", "Wildebeest", "Flamingos", "Meerkats", "Aardvarks", "Brown Hyenas", "Ostriches"],
     activities: ["Game drives", "Quad biking", "Cultural visits", "Star gazing", "Photography", "Archaeological tours"],
-    image: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    image: "/images/okavango-aerial.jpg"
   },
   {
     id: "central-kalahari", 
@@ -196,7 +196,7 @@ export const destinations = [
     bestTime: "November to April (after rains)",
     wildlife: ["Black-maned Lions", "Cheetahs", "Brown Hyenas", "Gemsbok", "Springbok", "Meerkats", "Secretary Birds"],
     activities: ["Game drives", "Cultural visits", "Photography", "Star gazing", "Walking safaris", "San tracking experience"],
-    image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    image: "/images/cheetah-family.jpg"
   }
 ];
 
@@ -206,7 +206,7 @@ export const packages = [
     title: "Budget Safari: Moremi & Khwai",
     slug: "budget-moremi-khwai", 
     duration: "4 Days",
-    price: "From $280",
+    price: "From $350",
     type: "Budget",
     shortDescription: "Experience Botswana's wildlife without breaking the bank. This 4-day adventure covers two of our most spectacular destinations.",
     description: "This budget-friendly safari takes you through Moremi Game Reserve and Khwai Concession, offering incredible wildlife viewing opportunities while keeping costs manageable. Perfect for first-time safari visitors or budget-conscious travelers.",
@@ -247,7 +247,7 @@ export const packages = [
         description: "Final game drive, breakfast, return to Maun airport or accommodation."
       }
     ],
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/impalas-waterhole.jpg"
   },
   {
     id: "custom-safari",
@@ -281,7 +281,7 @@ export const packages = [
       "Makgadikgadi Pans",
       "Central Kalahari"
     ],
-    image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/cheetah-family.jpg"
   }
 ];
 
@@ -339,7 +339,7 @@ export const blogPosts = [
     publishDate: "2024-01-15",
     readTime: "5 min read",
     tags: ["Okavango Delta", "Travel Planning", "Seasonal Guide"],
-    image: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/okavango-aerial.jpg"
   },
   {
     id: "what-to-pack-mobile-safari",
@@ -351,7 +351,7 @@ export const blogPosts = [
     publishDate: "2024-01-10",
     readTime: "7 min read",
     tags: ["Packing Guide", "Mobile Safari", "Travel Tips"],
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/impalas-waterhole.jpg"
   },
   {
     id: "family-friendly-botswana-safaris",
@@ -363,7 +363,7 @@ export const blogPosts = [
     publishDate: "2024-01-05", 
     readTime: "6 min read",
     tags: ["Family Safari", "Children", "Travel Planning"],
-    image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/cheetah-family.jpg"
   },
   {
     id: "safety-on-safari-emt-advantages",
@@ -375,7 +375,7 @@ export const blogPosts = [
     publishDate: "2023-12-28",
     readTime: "8 min read", 
     tags: ["Safety", "EMT", "Medical Preparedness"],
-    image: "https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/giraffe.jpg"
   },
   {
     id: "wildlife-photography-tips-botswana",
@@ -387,7 +387,7 @@ export const blogPosts = [
     publishDate: "2023-12-20",
     readTime: "9 min read",
     tags: ["Photography", "Wildlife", "Technical Tips"],
-    image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/lion-cubs.jpg"
   },
   {
     id: "sustainable-safari-practices",
@@ -399,6 +399,6 @@ export const blogPosts = [
     publishDate: "2023-12-15",
     readTime: "6 min read",
     tags: ["Sustainability", "Conservation", "Responsible Tourism"],
-    image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400"
+    image: "/images/cheetah-family.jpg"
   }
 ];
